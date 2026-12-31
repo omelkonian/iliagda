@@ -6,7 +6,7 @@
 <a id="79" class="Keyword">open</a> <a id="84" class="Keyword">import</a> <a id="91" href="Iliagda.Morphology.html" class="Module">Iliagda.Morphology</a>
 <a id="110" class="Keyword">open</a> <a id="115" class="Keyword">import</a> <a id="122" href="Iliagda.Prosody.Core.html" class="Module">Iliagda.Prosody.Core</a>
 <a id="143" class="Keyword">open</a> <a id="148" class="Keyword">import</a> <a id="155" href="Iliagda.Dec.Core.html" class="Module">Iliagda.Dec.Core</a>
-<a id="172" class="Keyword">open</a> <a id="177" class="Keyword">import</a> <a id="184" href="Iliagda.Lexicon.html" class="Module">Iliagda.Lexicon</a> <a id="200" class="Keyword">using</a> <a id="206" class="Symbol">(</a><a id="207" href="Iliagda.Lexicon.html#1985" class="Function">stripProclitic</a><a id="221" class="Symbol">)</a>
+<a id="172" class="Keyword">open</a> <a id="177" class="Keyword">import</a> <a id="184" href="Iliagda.Lexicon.html" class="Module">Iliagda.Lexicon</a> <a id="200" class="Keyword">using</a> <a id="206" class="Symbol">(</a><a id="207" href="Iliagda.Lexicon.html#2688" class="Function">stripProclitic</a><a id="221" class="Symbol">)</a>
 
 <a id="224" class="Comment">-- ** The declared table of inserted (unwritten) letters.</a>
 
@@ -45,7 +45,7 @@
 
 <a id="readingLookup"></a><a id="1464" href="Iliagda.Reading.html#1464" class="Function">readingLookup</a> <a id="1478" class="Symbol">:</a> <a id="1480" href="Iliagda.Morphology.html#1696" class="Function">Syllables</a> <a id="1490" href="Iliagda.Init.html#4705" class="Generalizable">n</a> <a id="1492" class="Symbol">→</a> <a id="1494" href="Agda.Builtin.Maybe.html#135" class="Datatype">Maybe</a> <a id="1500" href="Iliagda.Reading.html#288" class="Datatype">Reading</a>
 <a id="1508" href="Iliagda.Reading.html#1464" class="Function">readingLookup</a> <a id="1522" href="Iliagda.Reading.html#1522" class="Bound">sys</a>
-  <a id="1528" class="Keyword">using</a> <a id="1534" href="Iliagda.Reading.html#1534" class="Bound">ls</a> ← <a id="1539" href="Iliagda.Lexicon.html#1985" class="Function">stripProclitic</a> <a id="1554" href="Function.Base.html#1993" class="Function Operator">$</a> <a id="1556" href="Iliagda.Morphology.html#1722" class="Function">unsyllables</a> <a id="1568" href="Iliagda.Reading.html#1522" class="Bound">sys</a>
+  <a id="1528" class="Keyword">using</a> <a id="1534" href="Iliagda.Reading.html#1534" class="Bound">ls</a> ← <a id="1539" href="Iliagda.Lexicon.html#2688" class="Function">stripProclitic</a> <a id="1554" href="Function.Base.html#1993" class="Function Operator">$</a> <a id="1556" href="Iliagda.Morphology.html#1722" class="Function">unsyllables</a> <a id="1568" href="Iliagda.Reading.html#1522" class="Bound">sys</a>
   <a id="1574" class="Symbol">=</a> <a id="1576" href="Iliagda.Reading.html#1598" class="Function">go</a> <a id="1579" href="Iliagda.Reading.html#471" class="Function">readings</a>
   <a id="1590" class="Keyword">where</a>
   <a id="1598" href="Iliagda.Reading.html#1598" class="Function">go</a> <a id="1601" class="Symbol">:</a> <a id="1603" href="Agda.Builtin.List.html#147" class="Datatype">List</a> <a id="1608" href="Iliagda.Reading.html#288" class="Datatype">Reading</a> <a id="1616" class="Symbol">→</a> <a id="1618" href="Agda.Builtin.Maybe.html#135" class="Datatype">Maybe</a> <a id="1624" href="Iliagda.Reading.html#288" class="Datatype">Reading</a>
