@@ -18,20 +18,19 @@ data Reading : Type where
 
 readings : List Reading
 readings
-  = unwritten [ ἔ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ ε ⨾ ν ] ϝ 1 1
-  ∷ unwritten [ ἔ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ ε ] ϝ 1 1
-  ∷ unwritten [ ἔ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ α ⨾ ς ] ϝ 1 1
-  ∷ unwritten [ ἐ ⨾ δ ⨾ ε ⨾ ί ⨾ σ ⨾ α ⨾ τ ⨾ ε ] ϝ 1 1
-  ∷ unwritten [ ὑ ⨾ π ⨾ έ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ α ⨾ ν ] ϝ 2 1
-  ∷ unwritten [ ὑ ⨾ π ⨾ ο ⨾ δ ⨾ ε ⨾ ί ⨾ σ ⨾ α ⨾ ν ⨾ τ ⨾ ε ⨾ ς ] ϝ 2 1
-  ∷ unwritten [ ὑ ⨾ π ⨾ ο ⨾ δ ⨾ ε ⨾ ί ⨾ σ ⨾ α ⨾ ς ] ϝ 2 1
-  ∷ unwritten [ Β ⨾ ο ⨾ ρ ⨾ έ ⨾ ῃ ] ρ 0 2
-  ∷ unwritten [ Β ⨾ ο ⨾ ρ ⨾ έ ⨾ η ⨾ ς ] ρ 0 2
-  ∷ unwritten [ φ ⨾ ι ⨾ ƛ ⨾ ο ⨾ μ ⨾ ε ⨾ ι ⨾ δ ⨾ ὴ ⨾ ς ] μ 1 2
-  ∷ unwritten [ φ ⨾ ι ⨾ ƛ ⨾ ο ⨾ μ ⨾ ε ⨾ ι ⨾ δ ⨾ ή ⨾ ς ] μ 1 2
-  ∷ unwritten [ ἐ ⨾ ƛ ⨾ ί ⨾ σ ⨾ σ ⨾ ε ⨾ τ ⨾ ο ] ἰ 0 1
-  -- ** Middle Liddell
-  ∷ unwritten [ ὄ ⨾ φ ⨾ ι ⨾ ν ] π 0 1
+  = unwritten [ ἔ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ ε ⨾ ν ] ϝ 1 1 -- LSJ, s.v. δείδω
+  ∷ unwritten [ ἔ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ ε ] ϝ 1 1 -- LSJ, s.v. δείδω
+  ∷ unwritten [ ἔ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ α ⨾ ς ] ϝ 1 1 -- LSJ, s.v. δείδω
+  ∷ unwritten [ ἐ ⨾ δ ⨾ ε ⨾ ί ⨾ σ ⨾ α ⨾ τ ⨾ ε ] ϝ 1 1 -- LSJ, s.v. δείδω
+  ∷ unwritten [ ὑ ⨾ π ⨾ έ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ α ⨾ ν ] ϝ 2 1 -- LSJ, s.v. δείδω, ὑποδείδω
+  ∷ unwritten [ ὑ ⨾ π ⨾ ο ⨾ δ ⨾ ε ⨾ ί ⨾ σ ⨾ α ⨾ ν ⨾ τ ⨾ ε ⨾ ς ] ϝ 2 1 -- LSJ, s.v. δείδω, ὑποδείδω
+  ∷ unwritten [ ὑ ⨾ π ⨾ ο ⨾ δ ⨾ ε ⨾ ί ⨾ σ ⨾ α ⨾ ς ] ϝ 2 1 -- LSJ, s.v. δείδω, ὑποδείδω
+  ∷ unwritten [ Β ⨾ ο ⨾ ρ ⨾ έ ⨾ ῃ ] ρ 0 2 -- Cunliffe, s.v. Βορέης (long first syllable); ρ as in Attic Βορρᾶς (LSJ, s.v. Βορέας)
+  ∷ unwritten [ Β ⨾ ο ⨾ ρ ⨾ έ ⨾ η ⨾ ς ] ρ 0 2 -- Cunliffe, s.v. Βορέης (long first syllable); ρ as in Attic Βορρᾶς (LSJ, s.v. Βορέας)
+  ∷ unwritten [ φ ⨾ ι ⨾ ƛ ⨾ ο ⨾ μ ⨾ ε ⨾ ι ⨾ δ ⨾ ὴ ⨾ ς ] μ 1 2 -- LSJ, s.v. φιλομμειδής
+  ∷ unwritten [ φ ⨾ ι ⨾ ƛ ⨾ ο ⨾ μ ⨾ ε ⨾ ι ⨾ δ ⨾ ή ⨾ ς ] μ 1 2 -- LSJ, s.v. φιλομμειδής
+  ∷ unwritten [ ἐ ⨾ ƛ ⨾ ί ⨾ σ ⨾ σ ⨾ ε ⨾ τ ⨾ ο ] ƛ 0 1 -- Monro, Homeric Grammar, §371; written ἐλλίσσετο in Iliad 21.71
+  ∷ unwritten [ ὄ ⨾ φ ⨾ ι ⨾ ν ] π 0 1 -- LSJ, s.v. ὄφις; Middle Liddell
   -- ** DB-Monro pg.343 footnote
   -- ∷ deletion [ ἀ ⨾ ν ⨾ δ ; ρ ⨾ ο ⨾ τ ⨾ ῆ ⨾ τ ⨾ α ] 1
   -- ∷ deletion [ ἀ ⨾ ν ⨾ δ ; ρ ⨾ ο ⨾ τ ⨾ ῆ ⨾ τ ⨾ ά ] 1

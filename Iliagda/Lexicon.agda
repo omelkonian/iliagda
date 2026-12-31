@@ -24,29 +24,29 @@ open Entry public
 
 lexicon : List Entry
 lexicon
-  = mkEntry [ Ἀ ⨾ φ ⨾ ρ ⨾ ο ⨾ δ ⨾ ί ⨾ τ ] (prefix 0) ·
-  ∷ mkEntry [ ἀ ⨾ μ ⨾ φ ⨾ ι ] (prefix 1) ·
-  ∷ mkEntry [ ἀ ⨾ μ ⨾ φ ⨾ ὶ ] (prefix 1) ·
-  ∷ mkEntry [ ἀ ⨾ ƛ ⨾ ƛ ⨾ ὰ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ὀ ⨾ ξ ⨾ ὺ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ῥ ⨾ α ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ῥ ⨾ ά ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ἔ ⨾ ρ ⨾ γ ⨾ α ] (exact (from-end 0)) ·
-  ∷ mkEntry [ π ⨾ τ ⨾ ε ⨾ ρ ⨾ ό ⨾ ε ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) ·
-  ∷ mkEntry [ δ ⨾ ο ⨾ υ ⨾ ρ ⨾ ὶ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ π ⨾ ο ⨾ ƛ ⨾ ƛ ⨾ ὰ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ἄ ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) ·
-  ∷ mkEntry [ κ ⨾ α ⨾ ƛ ⨾ ὰ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ἐ ⨾ ƛ ⨾ ε ⨾ ε ⨾ ι ⨾ ν ⨾ ὰ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ἐ ⨾ σ ⨾ σ ⨾ ι ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ἐ ⨾ σ ⨾ τ ⨾ ὶ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ ὅ ⨾ θ ⨾ ι ] (exact (from-end 0)) · -- due to Wyer Grammar book (dative plural)
-  ∷ mkEntry [ ε ⨾ ἰ ⨾ ν ⨾ ὶ ] (exact (from-end 0)) ·
-  ∷ mkEntry [ γ ⨾ υ ⨾ μ ⨾ ν ⨾ ω ⨾ θ ⨾ έ ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) ·
-  ∷ mkEntry [ τ ⨾ ε ⨾ ι ⨾ χ ⨾ ε ⨾ σ ⨾ ι ⨾ π ⨾ ƛ ⨾ ῆ ⨾ τ ⨾ α ] (exact (from-start 2)) ·
-  ∷ mkEntry [ ἀ ⨾ β ⨾ ρ ⨾ ό ⨾ τ ⨾ η ] (exact (from-start 0)) ·
-  ∷ mkEntry [ ἀ ⨾ β ⨾ ρ ⨾ ο ⨾ τ ⨾ ά ⨾ ξ ⨾ ο ⨾ μ ⨾ ε ⨾ ν ] (exact (from-start 0)) · -- DB-Monro pg.??
-  ∷ mkEntry [ ἀ ⨾ ν ⨾ δ ⨾ ρ ⨾ ο ⨾ τ ⨾ ῆ ⨾ τ ] (prefix 0) · -- DB-Monro pg.343 footnote
+  -- Pharr leaves short doubtful vowels unmarked (§520)
+  = mkEntry [ Ἀ ⨾ φ ⨾ ρ ⨾ ο ⨾ δ ⨾ ί ⨾ τ ] (prefix 0) · -- Monro, Homeric Grammar, §370; Cunliffe, s.v. Ἀφροδίτη
+  ∷ mkEntry [ ἀ ⨾ μ ⨾ φ ⨾ ι ] (prefix 1) · -- Pharr pg.345
+  ∷ mkEntry [ ἀ ⨾ μ ⨾ φ ⨾ ὶ ] (prefix 1) · -- Pharr pg.345
+  ∷ mkEntry [ ἀ ⨾ ƛ ⨾ ƛ ⨾ ὰ ] (exact (from-end 0)) · -- Pharr pg.344
+  ∷ mkEntry [ ὀ ⨾ ξ ⨾ ὺ ] (exact (from-end 0)) · -- Pharr pg.368
+  ∷ mkEntry [ ῥ ⨾ α ] (exact (from-end 0)) · -- Pharr pg.373; LSJ, s.v. ῥά
+  ∷ mkEntry [ ῥ ⨾ ά ] (exact (from-end 0)) · -- Pharr pg.373; LSJ, s.v. ῥά
+  ∷ mkEntry [ ἔ ⨾ ρ ⨾ γ ⨾ α ] (exact (from-end 0)) · -- neuter plural, as τά in Pharr pg.374
+  ∷ mkEntry [ δ ⨾ ο ⨾ υ ⨾ ρ ⨾ ὶ ] (exact (from-end 0)) · -- Pharr pg.352
+  ∷ mkEntry [ π ⨾ ο ⨾ ƛ ⨾ ƛ ⨾ ὰ ] (exact (from-end 0)) · -- neuter plural, as τά in Pharr pg.374
+  ∷ mkEntry [ ἄ ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) · -- elided in ἄντ᾽ ὀφθαλμοῖιν (LSJ, s.v. ἄντα), hence short by Pharr §575
+  ∷ mkEntry [ κ ⨾ α ⨾ ƛ ⨾ ὰ ] (exact (from-end 0)) · -- neuter plural, as τά in Pharr pg.374
+  ∷ mkEntry [ ἐ ⨾ ƛ ⨾ ε ⨾ ε ⨾ ι ⨾ ν ⨾ ὰ ] (exact (from-end 0)) · -- neuter plural, as τά in Pharr pg.374
+  ∷ mkEntry [ ἐ ⨾ σ ⨾ σ ⨾ ι ] (exact (from-end 0)) · -- Pharr pg.357
+  ∷ mkEntry [ ἐ ⨾ σ ⨾ τ ⨾ ὶ ] (exact (from-end 0)) · -- Pharr pg.357
+  ∷ mkEntry [ ὅ ⨾ θ ⨾ ι ] (exact (from-end 0)) · -- LSJ, s.v. ὅθι
+  ∷ mkEntry [ ε ⨾ ἰ ⨾ ν ⨾ ὶ ] (exact (from-end 0)) · -- as ἐνί in Pharr pg.354; LSJ, s.v. εἰνί
+  ∷ mkEntry [ γ ⨾ υ ⨾ μ ⨾ ν ⨾ ω ⨾ θ ⨾ έ ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) · -- as ἐόντα in Pharr pg.354
+  ∷ mkEntry [ τ ⨾ ε ⨾ ι ⨾ χ ⨾ ε ⨾ σ ⨾ ι ⨾ π ⨾ ƛ ⨾ ῆ ⨾ τ ⨾ α ] (exact (from-start 2)) · -- Monro, Homeric Grammar, §370
+  ∷ mkEntry [ ἀ ⨾ β ⨾ ρ ⨾ ό ⨾ τ ⨾ η ] (exact (from-start 0)) · -- Monro, Homeric Grammar, §370
+  ∷ mkEntry [ ἀ ⨾ β ⨾ ρ ⨾ ο ⨾ τ ⨾ ά ⨾ ξ ⨾ ο ⨾ μ ⨾ ε ⨾ ν ] (exact (from-start 0)) · -- Monro, Homeric Grammar, pg.402 (on §370)
+  ∷ mkEntry [ ἀ ⨾ ν ⨾ δ ⨾ ρ ⨾ ο ⨾ τ ⨾ ῆ ⨾ τ ] (prefix 0) · -- Monro, Homeric Grammar, §370; LSJ, s.v. ἀνδροτής
   -- (["φί","λε"]:ws) -> (["φη","λε"]:ws)
   -- (["ἐ","πεὶ"]:ws) -> (["η","πεὶ"]:ws)
   ∷ []
@@ -94,6 +94,7 @@ open LexHit public
 
 -- specific words that preclude the firing of [522] (c.f. Level2)
 
+-- Monro, Homeric Grammar, §370; Autenrieth, s.v. Ζάκυνθος, Ζέλεια
 ¬doubleConsonantWords : List Letters
 ¬doubleConsonantWords =
   [ [ Ζ ⨾ ά ⨾ κ ⨾ υ ⨾ ν ⨾ θ ⨾ ο ⨾ ν ]
@@ -102,6 +103,7 @@ open LexHit public
   ⨾ [ Ζ ⨾ ε ⨾ ƛ ⨾ ε ⨾ ί ⨾ η ⨾ ς ]
   ]
 
+-- Monro, Homeric Grammar, §370; LSJ, s.v. Σκάμανδρος
 ¬twoConsonantWords : List Letters
 ¬twoConsonantWords =
   [ [ Σ ⨾ κ ⨾ α ⨾ μ ⨾ ά ⨾ ν ⨾ δ ⨾ ρ ⨾ ι ⨾ ο ⨾ ν ]
