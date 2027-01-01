@@ -17,11 +17,13 @@ curl -fsSL "$URL" -o raw.xml
 
 tr -d '\r' < raw.xml \
   | tr '\n' ' ' \
-  | sed -E 's,<note[^>]*>[^<]*</note>,,g; s,<div type="textpart" subtype="Book" n="([^"]*)">,\n=== Book \1 ===\n,g; s,</l>,\n,g' \
+  | sed -E 's,<note[^>]*>[^<]*</note>,,g; s,<div ([^>]* )?n="([0-9]+)"[^>]*>,\n=== Book \2 ===\n,g; s,</l>,\n,g' \
   | grep -E '^[[:space:]]*=== Book|<l n=' \
   | sed -E 's/<l n="([0-9]+)"[^>]*>/\1 /; s/<[^>]*>//g; s/^[[:space:]]+//; s/[[:space:]]+$//; s/  +/ /g; s/[ʼ’'\'']/᾽/g' \
-  | awk '/^=== Book / { out = "raw/book_" $3 ".txt"; line = 0; next }
-         out { n = $1; sub(/^[0-9]+ */, ""); while (++line < n) print "" > out; print > out }'
+  | awk 'function write() { for (n = 1; n <= last; n++) print verse[n] > ("raw/book_" book ".txt"); split("", verse); last = 0 }
+         /^=== Book / { write(); book = $3; next }
+         { n = $1; sub(/^[0-9]+ */, ""); verse[n] = $0; if (n > last) last = n }
+         END { write() }'
 
 cd ../..
 runghc Syllabify.hs "$poem"

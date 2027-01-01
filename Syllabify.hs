@@ -42,8 +42,10 @@ joinElided (w : ws) = w : joinElided ws
 joinElided []       = []
 
 syllabify :: String -> String
-syllabify = unwords . map (hyphenate . syllables) . joinElided . words . filter (`notElem` ",.;·")
-  where hyphenate = foldr1 (\s s' -> s <> "-" <> s')
+syllabify = unwords . map (hyphenate . syllables) . joinElided . words . map blank
+  where
+  blank c   = if c `elem` ",.;·—" then ' ' else c
+  hyphenate = foldr1 (\s s' -> s <> "-" <> s')
 
 main :: IO ()
 main = do
