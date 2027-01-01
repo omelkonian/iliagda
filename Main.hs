@@ -21,7 +21,7 @@ import Explanation (Explanation (..), Fact (..), ruleName, ruleNames)
 import Explanation.ToText
 import Explanation.ToJson (verseJson, bookJson)
 import Explanation.Check
-import Corpus (allBooks)
+import Corpus (Poem, readPoem, folder, books)
 
 type Letter   = Char
 type Syllable = String
@@ -43,12 +43,12 @@ readVerseIndex s
   | otherwise
   = error "Input verse in `BOOK.VERSE` format."
 
-getVerse :: VerseIndex -> Verse
-getVerse i@(b :.: v) = fromMaybe missing (lookup v (allBooks !! (b - 1)))
+getVerse :: Poem -> VerseIndex -> Verse
+getVerse poem i@(b :.: v) = fromMaybe missing (lookup v (books poem !! (b - 1)))
   where missing = error ("No verse " <> show i <> " in the text.")
 
-allIndices :: [VerseIndex]
-allIndices = [b :.: v | (b, vs) <- zip [1 ..] allBooks, (v, _) <- vs]
+allIndices :: Poem -> [VerseIndex]
+allIndices poem = [b :.: v | (b, vs) <- zip [1 ..] (books poem), (v, _) <- vs]
 
 -- ** computing derivations
 
@@ -79,40 +79,44 @@ reportStats nss = unlines (byFeet ++ [""] ++ bySpurious)
 
 -- ** USAGE **
 --
--- Report on derivations of all verses:
---    $ iliagda
+-- <POEM> is either `iliad` or `odyssey`.
+--
+-- Write the explanations and coverage of a book (or of all books) to artifacts/<POEM>/:
+--    $ iliagda <POEM> [BOOK]
 --
 -- Check a single verse from one of the books:
---    $ iliagda <BOOK>.<VERSE>
+--    $ iliagda <POEM> <BOOK>.<VERSE>
 --
 -- Explain a single verse from one of the books, or a given one:
---    $ iliagda --explain <BOOK>.<VERSE>
+--    $ iliagda <POEM> --explain <BOOK>.<VERSE>
 --    $ iliagda --explain sy₁-sy₂-...-syₙ <WORD₂> ... <WORDₘ>
 --
--- Check the Explanation invariants over a book (or the whole corpus):
---    $ iliagda --check [BOOK]
---
--- Emit a book's Explanations to artifacts/explanations/<BOOK>.json, for the site:
---    $ iliagda --json <BOOK>
+-- Check the Explanation invariants over a book (or a whole poem):
+--    $ iliagda <POEM> --check [BOOK]
 --
 -- Check a single given verse (syllables separated by '-'):
 --    $ iliagda sy₁-sy₂-...-syₙ <WORD₂> ... <WORDₘ>
 --
 main :: IO ()
 main = getArgs >>= \case
-  [] -> mapM_ emitBook [1 .. length allBooks]
-  ["--explain", s] -> explainVerse =<< readVerse s
-  ("--explain" : as) -> explainVerse (map (splitOn "-") as)
-  ["--check"] -> checkAll allIndices
-  ["--check", b] -> checkAll [i | i@(b' :.: _) <- allIndices, b' == read b]
-  [s] | all isDigit s -> emitBook (read s)
-  [s] -> checkVerse =<< readVerse s
+  (readPoem -> Just poem) : as -> onPoem poem as
+  "--explain" : as -> explainVerse (map (splitOn "-") as)
   as -> checkVerse (map (splitOn "-") as)
  where
-  checkAll :: [VerseIndex] -> IO ()
-  checkAll ixs = do
+  onPoem :: Poem -> [String] -> IO ()
+  onPoem poem = \case
+    [] -> mapM_ (emitBook poem) [1 .. length (books poem)]
+    ["--explain", s] -> explainVerse =<< readVerse poem s
+    ["--check"] -> checkAll poem (allIndices poem)
+    ["--check", b] -> checkAll poem [i | i@(b' :.: _) <- allIndices poem, b' == read b]
+    [s] | all isDigit s -> emitBook poem (read s)
+        | otherwise -> checkVerse =<< readVerse poem s
+    _ -> error "Too many arguments."
+
+  checkAll :: Poem -> [VerseIndex] -> IO ()
+  checkAll poem ixs = do
     fired <- fmap concat $ forM ixs $ \i -> do
-      let ds = AGDA.explainVerse (getVerse i)
+      let ds = AGDA.explainVerse (getVerse poem i)
       fmap concat $ forM ds $ \d@(Explanation _ _ _ _ fs) -> do
         mapM_ (\v -> T.putStrLn (T.pack (show i <> ": ") <> v)) (violations d)
         return [ruleName r | Fact _ r _ _ <- fs]
@@ -122,14 +126,14 @@ main = getArgs >>= \case
         0 -> "NEVER FIRED"
         k -> show k
 
-  emitBook :: Int -> IO ()
-  emitBook b = do
-    createDirectoryIfMissing True "artifacts/explanations"
-    createDirectoryIfMissing True "artifacts/coverage"
+  emitBook :: Poem -> Int -> IO ()
+  emitBook poem b = do
+    createDirectoryIfMissing True (folder poem <> "/explanations")
+    createDirectoryIfMissing True (folder poem <> "/coverage")
     start <- getCPUTime
-    cov <- openFile ("artifacts/coverage/" <> show b <> ".txt") WriteMode
+    cov <- openFile (folder poem <> "/coverage/" <> show b <> ".txt") WriteMode
     hSetEncoding cov utf8
-    vs <- forM (allBooks !! (b - 1)) $ \(n, v) -> do
+    vs <- forM (books poem !! (b - 1)) $ \(n, v) -> do
       let es  = AGDA.explainVerse v
           ns  = [fromInteger p | Explanation p _ _ _ _ <- es]
           t   = verseJson n es
@@ -139,7 +143,7 @@ main = getArgs >>= \case
       mapM_ (\m -> T.hPutStrLn stderr (T.pack (show b <> "." <> show n <> ": ") <> m)) bad
       hFlush cov
       return (t, ns, length bad, fired)
-    let path = "artifacts/explanations/" <> show b <> ".json"
+    let path = folder poem <> "/explanations/" <> show b <> ".json"
         vio  = sum [x | (_, _, x, _) <- vs]
         fired = concat [x | (_, _, _, x) <- vs]
         nss  = [x | (_, x, _, _) <- vs]
@@ -155,11 +159,11 @@ main = getArgs >>= \case
         k -> show k
     hClose cov
 
-  readVerse :: String -> IO Verse
-  readVerse s = do
+  readVerse :: Poem -> String -> IO Verse
+  readVerse poem s = do
     let i = readVerseIndex s
     putStrLn $ "\nv" <> show i <> ")\n"
-    return $ getVerse i
+    return $ getVerse poem i
 
   explainVerse :: Verse -> IO ()
   explainVerse v = case AGDA.explainVerse v of
