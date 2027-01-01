@@ -70,7 +70,7 @@
 1.70: ✓ [2]
 1.71: ✓ [1]
 1.72: ✓ [1]
-1.73: ✓ [2]
+1.73: ✓ [1]
 1.74: ✓ [4]
 1.75: ✓ [1]
 1.76: ✓ [1]
@@ -250,7 +250,7 @@
 1.250: ✓ [1]
 1.251: ✓ [2]
 1.252: ✓ [2]
-1.253: ✓ [2]
+1.253: ✓ [1]
 1.254: ✓ [1]
 1.255: ✓ [1]
 1.256: ✓ [2]
@@ -612,15 +612,15 @@
 
 ** STATS **
 
-wrote artifacts/explanations/1.json: 611 verses, 0 unscanned, 0 violations, 2773.2 sec
+wrote artifacts/explanations/1.json: 611 verses, 0 unscanned, 0 violations, 1704.3 sec
 0-meter derivations: 0
 1-meter derivations: 596
 2-meter derivations: 13
 3-meter derivations: 1
 4-meter derivations: 1
 
-1-parse derivations: 478
-2-parse derivations: 129
+1-parse derivations: 480
+2-parse derivations: 127
 3-parse derivations: 0
 4-parse derivations: 19
 5-parse derivations: 0
@@ -629,14 +629,14 @@ wrote artifacts/explanations/1.json: 611 verses, 0 unscanned, 0 violations, 2773
 8-parse derivations: 3
 
   unwritten: 3
-  longByNature: 3180
-  shortByNature: 3543
+  longByNature: 3181
+  shortByNature: 3546
   byLexicon: 45
   1160: 139
-  1161: 13
+  1161: 12
   1162: 75
   1163: 255
-  merge: 12
+  merge: 11
   522: 1496
   1173: 233
   524: 53

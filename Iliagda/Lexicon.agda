@@ -28,6 +28,7 @@ lexicon
   = mkEntry [ Ἀ ⨾ φ ⨾ ρ ⨾ ο ⨾ δ ⨾ ί ⨾ τ ] (prefix 0) · -- Monro, Homeric Grammar, §370; Cunliffe, s.v. Ἀφροδίτη
   ∷ mkEntry [ ἀ ⨾ μ ⨾ φ ⨾ ι ] (prefix 1) · -- Pharr pg.345
   ∷ mkEntry [ ἀ ⨾ μ ⨾ φ ⨾ ὶ ] (prefix 1) · -- Pharr pg.345
+  ∷ mkEntry [ Ἀ ⨾ μ ⨾ φ ⨾ ι ] (prefix 1) · -- as ἀμφί in Pharr pg.345
   ∷ mkEntry [ ἀ ⨾ ƛ ⨾ ƛ ⨾ ὰ ] (exact (from-end 0)) · -- Pharr pg.344
   ∷ mkEntry [ ὀ ⨾ ξ ⨾ ὺ ] (exact (from-end 0)) · -- Pharr pg.368
   ∷ mkEntry [ ῥ ⨾ α ] (exact (from-end 0)) · -- Pharr pg.373; LSJ, s.v. ῥά
