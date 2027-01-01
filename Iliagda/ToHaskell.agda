@@ -118,9 +118,9 @@ module _ (v : RawVerse) (let _ , ws = mkVerse v) where
     groupDerivations′ : Derivations ws → List (Feet × List String)
     groupDerivations′ [] = []
     groupDerivations′ ((_ , hm , p) ∷ ds)
+      with ids ← groupDerivations′ ds
       using i ← unmkPM hm
       using s ← show p
-      using ids ← groupDerivations′ ds
       with ¿ i ∈ map proj₁ ids ¿
     ... | no _
       = (i , [ s ]) ∷ ids
@@ -136,9 +136,9 @@ module _ (v : RawVerse) (let _ , ws = mkVerse v) where
     groupExplanations′ : Derivations ws → List (Feet × Explanation)
     groupExplanations′ [] = []
     groupExplanations′ ((_ , hm , p) ∷ ds)
+      with ies ← groupExplanations′ ds
       using i ← unmkPM hm
       using e ← explain p
-      using ies ← groupExplanations′ ds
       with ¿ i ∈ map proj₁ ies ¿
     ... | no _
       = (i , e) ∷ ies
