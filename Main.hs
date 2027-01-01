@@ -8,6 +8,7 @@ import System.CPUTime
 import Control.Monad (forM, forM_, when)
 import Data.Char (isDigit)
 import Data.List (sort)
+import Data.Maybe (fromMaybe)
 import Data.List.Split (splitOn)
 import Text.Printf (printf, hPrintf)
 import qualified Data.Text as T
@@ -26,30 +27,28 @@ type Letter   = Char
 type Syllable = String
 type Word     = [Syllable]
 type Verse    = [Word]
-type Book     = [Verse]
+type Book     = [(Int, Verse)]
 
 -- ** indexing books & verses
 
 data VerseIndex = Int :.: Int
 
 instance Show VerseIndex where
-  show (b :.: v) = show (b + 1) <> "." <> show (v + 1)
+  show (b :.: v) = show b <> "." <> show v
 
 readVerseIndex :: String -> VerseIndex
 readVerseIndex s
   | (b,'.':v) <- break (== '.') s
-  = (read b - 1) :.: (read v - 1)
+  = read b :.: read v
   | otherwise
   = error "Input verse in `BOOK.VERSE` format."
 
 getVerse :: VerseIndex -> Verse
-getVerse (b :.: v) = (allBooks !! b) !! v
+getVerse i@(b :.: v) = fromMaybe missing (lookup v (allBooks !! (b - 1)))
+  where missing = error ("No verse " <> show i <> " in the text.")
 
 allIndices :: [VerseIndex]
-allIndices =
-  flip concatMap (zip [0..] allBooks) $ \(i, b) ->
-    flip map (zip [0..] b) $ \(j, _) ->
-      i :.: j
+allIndices = [b :.: v | (b, vs) <- zip [1 ..] allBooks, (v, _) <- vs]
 
 -- ** computing derivations
 
@@ -105,7 +104,7 @@ main = getArgs >>= \case
   ["--explain", s] -> explainVerse =<< readVerse s
   ("--explain" : as) -> explainVerse (map (splitOn "-") as)
   ["--check"] -> checkAll allIndices
-  ["--check", b] -> checkAll [i | i@(b' :.: _) <- allIndices, b' == read b - 1]
+  ["--check", b] -> checkAll [i | i@(b' :.: _) <- allIndices, b' == read b]
   [s] | all isDigit s -> emitBook (read s)
   [s] -> checkVerse =<< readVerse s
   as -> checkVerse (map (splitOn "-") as)
@@ -130,7 +129,7 @@ main = getArgs >>= \case
     start <- getCPUTime
     cov <- openFile ("artifacts/coverage/" <> show b <> ".txt") WriteMode
     hSetEncoding cov utf8
-    vs <- forM (zip [1 ..] (allBooks !! (b - 1))) $ \(n, v) -> do
+    vs <- forM (allBooks !! (b - 1)) $ \(n, v) -> do
       let es  = AGDA.explainVerse v
           ns  = [fromInteger p | Explanation p _ _ _ _ <- es]
           t   = verseJson n es

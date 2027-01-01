@@ -455,10 +455,6 @@
 9.455: ✓ [1]
 9.456: ✓ [1]
 9.457: ✓ [1]
-9.458: ✓ [1]
-9.459: ✓ [1]
-9.460: ✓ [1]
-9.461: ✓ [1]
 9.462: ✓ [1]
 9.463: ✓ [2]
 9.464: ✓ [1]
@@ -714,28 +710,28 @@
 
 ** STATS **
 
-wrote artifacts/explanations/9.json: 713 verses, 0 unscanned, 0 violations, 355.1 sec
+wrote artifacts/explanations/9.json: 709 verses, 0 unscanned, 0 violations, 64.5 sec
 0-meter derivations: 0
-1-meter derivations: 690
+1-meter derivations: 686
 2-meter derivations: 22
 3-meter derivations: 1
 
-1-parse derivations: 577
+1-parse derivations: 573
 2-parse derivations: 146
 3-parse derivations: 0
 4-parse derivations: 14
 
   unwritten: 1
-  longByNature: 3665
-  shortByNature: 4140
+  longByNature: 3645
+  shortByNature: 4120
   byLexicon: 53
-  1160: 165
+  1160: 164
   1161: 28
-  1162: 80
-  1163: 322
+  1162: 79
+  1163: 320
   merge: 11
-  522: 1872
-  1173: 285
+  522: 1859
+  1173: 284
   524: 77
   1168: 15
   1167a: 67

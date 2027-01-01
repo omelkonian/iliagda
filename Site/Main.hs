@@ -12,7 +12,6 @@ import Site.Html
 
 restored :: [(Int, Int)]
 restored = [(8, 548), (8, 550), (8, 551), (8, 552),
-            (9, 458), (9, 459), (9, 460), (9, 461),
             (18, 604)]
 
 scansion :: J -> Scansion
@@ -28,10 +27,10 @@ scansion j = Scansion
   locus f = jInt (f .: "i")
   rule f = jText (f .: "r")
 
-bookVerses :: Int -> [[[String]]] -> J -> [Verse]
+bookVerses :: Int -> [(Int, [[String]])] -> J -> [Verse]
 bookVerses b bookWords doc =
   [ Verse n (maybe [] id (lookup n byNumber)) (map (map T.pack) ws) ((b, n) `elem` restored)
-  | (n, ws) <- zip [1 ..] bookWords ]
+  | (n, ws) <- bookWords ]
   where
   byNumber = [ (jInt (v .: "n"), map scansion (jList (v .: "s")))
              | v <- jList (doc .: "verses") ]
@@ -61,7 +60,7 @@ main = do
   mapM_ (\f -> copyFile ("Site/static/" <> f) ("docs/" <> f)) static
   putStrLn "wrote docs/"
 
-buildBook :: Text -> Text -> (Int, [[[String]]]) -> IO (Int, Int)
+buildBook :: Text -> Text -> (Int, [(Int, [[String]])]) -> IO (Int, Int)
 buildBook tpl quotes (b, bookWords) = do
   let path = "artifacts/explanations/" <> show b <> ".json"
   have <- doesFileExist path

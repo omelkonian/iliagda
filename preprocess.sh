@@ -11,20 +11,9 @@ tr -d '\r' < raw.xml \
   | tr '\n' ' ' \
   | sed -E 's,<note[^>]*>[^<]*</note>,,g; s,<div type="textpart" subtype="Book" n="([^"]*)">,\n=== Book \1 ===\n,g; s,</l>,\n,g' \
   | grep -E '^[[:space:]]*=== Book|<l n=' \
-  | sed -E 's/<[^>]*>//g; s/^[[:space:]]+//; s/[[:space:]]+$//; s/  +/ /g; s/[ʼ’'\'']/᾽/g' \
-  | awk '/^=== Book / { n = $3; next } n { print > ("raw/book_" n ".txt") }'
-
-# Restore Iliad 9.458–461 (athetized by Aristarchus, omitted by Munro–Allen;
-# preserved via Plutarch, De audiendis poetis 26F).
-{ head -n 457 raw/book_9.txt
-  cat <<'EOF'
-τὸν μὲν ἐγὼ βούλευσα κατακτάμεν ὀξέϊ χαλκῷ·
-ἀλλά τις ἀθανάτων παῦσεν χόλον, ὅς ῥ᾽ ἐνὶ θυμῷ
-δήμου θῆκε φάτιν καὶ ὀνείδεα πόλλ᾽ ἀνθρώπων,
-ὡς μὴ πατροφόνος μετ᾽ Ἀχαιοῖσιν καλεοίμην.
-EOF
-  tail -n +458 raw/book_9.txt
-} > raw/book_9.txt.tmp && mv raw/book_9.txt.tmp raw/book_9.txt
+  | sed -E 's/<l n="([0-9]+)"[^>]*>/\1 /; s/<[^>]*>//g; s/^[[:space:]]+//; s/[[:space:]]+$//; s/  +/ /g; s/[ʼ’'\'']/᾽/g' \
+  | awk '/^=== Book / { out = "raw/book_" $3 ".txt"; line = 0; next }
+         out { n = $1; sub(/^[0-9]+ */, ""); while (++line < n) print "" > out; print > out }'
 
 cd ..
 runghc Syllabify.hs
