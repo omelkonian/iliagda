@@ -48,6 +48,7 @@ toChar = λ where
   ἑ → 'ἑ'
   Ἕ → 'Ἕ'
   ἕ → 'ἕ'
+  ἒ → 'ἒ'
   ἓ → 'ἓ'
   έ → 'έ'
   ὲ → 'ὲ'
@@ -71,6 +72,7 @@ toChar = λ where
   ἣ → 'ἣ'
   ἧ → 'ἧ'
   ᾗ → 'ᾗ'
+  ᾑ → 'ᾑ'
   ή → 'ή'
   ῄ → 'ῄ'
   ὴ → 'ὴ'
@@ -222,6 +224,7 @@ toChar-inj {Ἑ} {Ἑ} refl = refl
 toChar-inj {ἑ} {ἑ} refl = refl
 toChar-inj {Ἕ} {Ἕ} refl = refl
 toChar-inj {ἕ} {ἕ} refl = refl
+toChar-inj {ἒ} {ἒ} refl = refl
 toChar-inj {ἓ} {ἓ} refl = refl
 toChar-inj {έ} {έ} refl = refl
 toChar-inj {ὲ} {ὲ} refl = refl
@@ -245,6 +248,7 @@ toChar-inj {ᾕ} {ᾕ} refl = refl
 toChar-inj {ἣ} {ἣ} refl = refl
 toChar-inj {ἧ} {ἧ} refl = refl
 toChar-inj {ᾗ} {ᾗ} refl = refl
+toChar-inj {ᾑ} {ᾑ} refl = refl
 toChar-inj {ή} {ή} refl = refl
 toChar-inj {ῄ} {ῄ} refl = refl
 toChar-inj {ὴ} {ὴ} refl = refl
