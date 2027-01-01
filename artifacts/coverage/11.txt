@@ -790,7 +790,7 @@
 11.790: ✓ [1]
 11.791: ✓ [1]
 11.792: ✓ [1]
-11.793: ✓ [1]
+11.793: ✓ [2]
 11.794: ✓ [1]
 11.795: ✓ [2]
 11.796: ✓ [1]
@@ -848,13 +848,13 @@
 
 ** STATS **
 
-wrote artifacts/explanations/11.json: 847 verses, 0 unscanned, 0 violations, 53.2 sec
+wrote artifacts/explanations/11.json: 847 verses, 0 unscanned, 0 violations, 654.6 sec
 0-meter derivations: 0
 1-meter derivations: 828
 2-meter derivations: 19
 
-1-parse derivations: 675
-2-parse derivations: 173
+1-parse derivations: 674
+2-parse derivations: 174
 3-parse derivations: 0
 4-parse derivations: 16
 5-parse derivations: 0
@@ -865,16 +865,16 @@ wrote artifacts/explanations/11.json: 847 verses, 0 unscanned, 0 violations, 53.
   unwritten: NEVER FIRED
   longByNature: 4012
   shortByNature: 5068
-  byLexicon: 82
+  byLexicon: 85
   1160: 193
   1161: 37
   1162: 134
-  1163: 365
+  1163: 366
   merge: 12
-  522: 2270
+  522: 2269
   1173: 261
   524: 96
   1168: 27
-  1167a: 113
+  1167a: 114
   1167b: 16
   1184: 436

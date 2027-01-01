@@ -321,7 +321,7 @@
 14.321: ✓ [1]
 14.322: ✓ [1]
 14.323: ✓ [2]
-14.324: ×
+14.324: ✓ [1]
 14.325: ✓ [1]
 14.326: ✓ [1]
 14.327: ✓ [2]
@@ -522,29 +522,29 @@
 
 ** STATS **
 
-wrote artifacts/explanations/14.json: 521 verses, 1 unscanned, 0 violations, 30.8 sec
-0-meter derivations: 1
-1-meter derivations: 508
+wrote artifacts/explanations/14.json: 521 verses, 0 unscanned, 0 violations, 339.4 sec
+0-meter derivations: 0
+1-meter derivations: 509
 2-meter derivations: 12
 
-1-parse derivations: 414
+1-parse derivations: 415
 2-parse derivations: 111
 3-parse derivations: 0
 4-parse derivations: 7
 
   unwritten: 1
-  longByNature: 2560
-  shortByNature: 3081
-  byLexicon: 50
-  1160: 110
+  longByNature: 2564
+  shortByNature: 3088
+  byLexicon: 49
+  1160: 111
   1161: 26
-  1162: 76
-  1163: 232
+  1162: 77
+  1163: 235
   merge: 1
-  522: 1347
+  522: 1349
   1173: 160
   524: 65
   1168: 21
   1167a: 62
   1167b: 8
-  1184: 243
+  1184: 244

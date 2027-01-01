@@ -910,7 +910,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/5.json: 909 verses, 1 unscanned, 0 violations, 118.5 sec
+wrote artifacts/explanations/5.json: 909 verses, 1 unscanned, 0 violations, 1027.5 sec
 0-meter derivations: 1
 1-meter derivations: 878
 2-meter derivations: 26
@@ -928,11 +928,11 @@ wrote artifacts/explanations/5.json: 909 verses, 1 unscanned, 0 violations, 118.
   unwritten: NEVER FIRED
   longByNature: 4395
   shortByNature: 5552
-  byLexicon: 84
+  byLexicon: 85
   1160: 164
   1161: 43
   1162: 139
-  1163: 413
+  1163: 418
   merge: 13
   522: 2481
   1173: 294

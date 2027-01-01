@@ -119,7 +119,7 @@
 18.119: ✓ [1]
 18.120: ✓ [1]
 18.121: ✓ [2]
-18.122: ×
+18.122: ✓ [1]
 18.123: ✓ [1,2]
 18.124: ✓ [1]
 18.125: ✓ [1]
@@ -618,27 +618,27 @@
 
 ** STATS **
 
-wrote artifacts/explanations/18.json: 617 verses, 1 unscanned, 0 violations, 38.0 sec
-0-meter derivations: 1
-1-meter derivations: 600
+wrote artifacts/explanations/18.json: 617 verses, 0 unscanned, 0 violations, 459.6 sec
+0-meter derivations: 0
+1-meter derivations: 601
 2-meter derivations: 15
 3-meter derivations: 1
 
-1-parse derivations: 500
+1-parse derivations: 501
 2-parse derivations: 120
 3-parse derivations: 1
 4-parse derivations: 12
 
   unwritten: 1
-  longByNature: 2969
-  shortByNature: 3663
-  byLexicon: 60
+  longByNature: 2975
+  shortByNature: 3664
+  byLexicon: 61
   1160: 140
   1161: 15
   1162: 80
-  1163: 340
+  1163: 342
   merge: 10
-  522: 1665
+  522: 1667
   1173: 202
   524: 82
   1168: 15

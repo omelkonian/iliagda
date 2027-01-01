@@ -355,7 +355,7 @@
 17.355: ✓ [1]
 17.356: ✓ [1]
 17.357: ✓ [1]
-17.358: ✓ [1]
+17.358: ✓ [2]
 17.359: ✓ [1]
 17.360: ✓ [1]
 17.361: ✓ [1]
@@ -762,30 +762,30 @@
 
 ** STATS **
 
-wrote artifacts/explanations/17.json: 761 verses, 0 unscanned, 0 violations, 54.0 sec
+wrote artifacts/explanations/17.json: 761 verses, 0 unscanned, 0 violations, 614.6 sec
 0-meter derivations: 0
 1-meter derivations: 734
 2-meter derivations: 24
 3-meter derivations: 3
 
-1-parse derivations: 621
-2-parse derivations: 157
+1-parse derivations: 620
+2-parse derivations: 158
 3-parse derivations: 2
 4-parse derivations: 11
 
   unwritten: NEVER FIRED
   longByNature: 3623
   shortByNature: 4702
-  byLexicon: 70
+  byLexicon: 74
   1160: 162
   1161: 56
-  1162: 100
-  1163: 313
+  1162: 101
+  1163: 315
   merge: 7
-  522: 2085
+  522: 2084
   1173: 256
   524: 134
   1168: 31
-  1167a: 73
+  1167a: 74
   1167b: 15
   1184: 368

@@ -443,7 +443,7 @@
 7.443: ✓ [1]
 7.444: ✓ [1]
 7.445: ✓ [1]
-7.446: ×
+7.446: ✓ [1]
 7.447: ✓ [1]
 7.448: ✓ [1]
 7.449: ✓ [1]
@@ -483,13 +483,13 @@
 
 ** STATS **
 
-wrote artifacts/explanations/7.json: 482 verses, 1 unscanned, 0 violations, 27.5 sec
-0-meter derivations: 1
-1-meter derivations: 466
+wrote artifacts/explanations/7.json: 482 verses, 0 unscanned, 0 violations, 317.8 sec
+0-meter derivations: 0
+1-meter derivations: 467
 2-meter derivations: 14
 3-meter derivations: 1
 
-1-parse derivations: 404
+1-parse derivations: 405
 2-parse derivations: 85
 3-parse derivations: 1
 4-parse derivations: 6
@@ -499,18 +499,18 @@ wrote artifacts/explanations/7.json: 482 verses, 1 unscanned, 0 violations, 27.5
 8-parse derivations: 1
 
   unwritten: NEVER FIRED
-  longByNature: 2471
-  shortByNature: 2805
-  byLexicon: 22
-  1160: 114
+  longByNature: 2476
+  shortByNature: 2810
+  byLexicon: 25
+  1160: 115
   1161: 32
-  1162: 74
-  1163: 191
+  1162: 75
+  1163: 193
   merge: 5
-  522: 1245
+  522: 1246
   1173: 166
   524: 53
   1168: 21
   1167a: 34
   1167b: 8
-  1184: 225
+  1184: 226

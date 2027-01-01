@@ -40,6 +40,9 @@ lexicon
   ∷ mkEntry [ ἐ ⨾ ƛ ⨾ ε ⨾ ε ⨾ ι ⨾ ν ⨾ ὰ ] (exact (from-end 0)) · -- neuter plural, as τά in Pharr pg.374
   ∷ mkEntry [ ἐ ⨾ σ ⨾ σ ⨾ ι ] (exact (from-end 0)) · -- Pharr pg.357
   ∷ mkEntry [ ἐ ⨾ σ ⨾ τ ⨾ ὶ ] (exact (from-end 0)) · -- Pharr pg.357
+  ∷ mkEntry [ ἐ ⨾ σ ⨾ τ ⨾ ι ] (exact (from-end 0)) · -- Pharr pg.357
+  ∷ mkEntry [ τ ⨾ ι ⨾ ν ⨾ α ] (exact (from-end 0)) · -- elided in τιν᾽, hence short by Pharr §575
+  ∷ mkEntry [ χ ⨾ ά ⨾ ρ ⨾ μ ⨾ α ] (exact (from-end 0)) · -- neuter in -μα, as δῶμα in Pharr §707
   ∷ mkEntry [ ὅ ⨾ θ ⨾ ι ] (exact (from-end 0)) · -- LSJ, s.v. ὅθι
   ∷ mkEntry [ ε ⨾ ἰ ⨾ ν ⨾ ὶ ] (exact (from-end 0)) · -- as ἐνί in Pharr pg.354; LSJ, s.v. εἰνί
   ∷ mkEntry [ γ ⨾ υ ⨾ μ ⨾ ν ⨾ ω ⨾ θ ⨾ έ ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) · -- as ἐόντα in Pharr pg.354

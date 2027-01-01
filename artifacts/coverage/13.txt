@@ -221,7 +221,7 @@
 13.221: ✓ [1]
 13.222: ✓ [1]
 13.223: ✓ [1]
-13.224: ✓ [2]
+13.224: ✓ [1]
 13.225: ✓ [1]
 13.226: ✓ [1]
 13.227: ✓ [1]
@@ -422,7 +422,7 @@
 13.422: ✓ [1]
 13.423: ✓ [1]
 13.424: ✓ [1]
-13.425: ✓ [1]
+13.425: ✓ [2,1]
 13.426: ✓ [2]
 13.427: ✓ [1]
 13.428: ✓ [1]
@@ -838,30 +838,30 @@
 
 ** STATS **
 
-wrote artifacts/explanations/13.json: 837 verses, 0 unscanned, 0 violations, 54.4 sec
+wrote artifacts/explanations/13.json: 837 verses, 0 unscanned, 0 violations, 654.3 sec
 0-meter derivations: 0
-1-meter derivations: 820
-2-meter derivations: 16
+1-meter derivations: 819
+2-meter derivations: 17
 3-meter derivations: 1
 
-1-parse derivations: 660
+1-parse derivations: 661
 2-parse derivations: 179
 3-parse derivations: 0
 4-parse derivations: 16
 
   unwritten: 1
-  longByNature: 3983
-  shortByNature: 5030
-  byLexicon: 85
+  longByNature: 3988
+  shortByNature: 5034
+  byLexicon: 87
   1160: 163
   1161: 42
   1162: 112
-  1163: 343
+  1163: 347
   merge: 6
-  522: 2277
-  1173: 283
+  522: 2279
+  1173: 284
   524: 82
   1168: 12
-  1167a: 93
-  1167b: 13
+  1167a: 95
+  1167b: 14
   1184: 402

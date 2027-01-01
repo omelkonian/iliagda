@@ -566,7 +566,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/8.json: 565 verses, 0 unscanned, 0 violations, 36.4 sec
+wrote artifacts/explanations/8.json: 565 verses, 0 unscanned, 0 violations, 456.1 sec
 0-meter derivations: 0
 1-meter derivations: 545
 2-meter derivations: 19
@@ -584,11 +584,11 @@ wrote artifacts/explanations/8.json: 565 verses, 0 unscanned, 0 violations, 36.4
   unwritten: NEVER FIRED
   longByNature: 2842
   shortByNature: 3433
-  byLexicon: 39
+  byLexicon: 41
   1160: 120
   1161: 24
   1162: 83
-  1163: 236
+  1163: 238
   merge: 5
   522: 1514
   1173: 179

@@ -805,7 +805,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/24.json: 804 verses, 1 unscanned, 0 violations, 51.0 sec
+wrote artifacts/explanations/24.json: 804 verses, 1 unscanned, 0 violations, 621.6 sec
 0-meter derivations: 1
 1-meter derivations: 781
 2-meter derivations: 20
@@ -819,11 +819,11 @@ wrote artifacts/explanations/24.json: 804 verses, 1 unscanned, 0 violations, 51.
   unwritten: 4
   longByNature: 3987
   shortByNature: 4811
-  byLexicon: 50
+  byLexicon: 52
   1160: 217
   1161: 33
-  1162: 119
-  1163: 327
+  1162: 120
+  1163: 328
   merge: 13
   522: 2149
   1173: 294

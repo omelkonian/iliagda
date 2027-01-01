@@ -530,7 +530,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/6.json: 529 verses, 0 unscanned, 0 violations, 32.0 sec
+wrote artifacts/explanations/6.json: 529 verses, 0 unscanned, 0 violations, 403.6 sec
 0-meter derivations: 0
 1-meter derivations: 510
 2-meter derivations: 15
@@ -544,14 +544,14 @@ wrote artifacts/explanations/6.json: 529 verses, 0 unscanned, 0 violations, 32.0
 
   unwritten: 1
   longByNature: 2710
-  shortByNature: 3164
-  byLexicon: 38
+  shortByNature: 3165
+  byLexicon: 41
   1160: 95
   1161: 26
-  1162: 54
+  1162: 55
   1163: 249
   merge: NEVER FIRED
-  522: 1395
+  522: 1396
   1173: 216
   524: 56
   1168: 10
