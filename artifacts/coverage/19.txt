@@ -425,7 +425,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/19.json: 424 verses, 0 unscanned, 0 violations, 279.1 sec
+wrote artifacts/explanations/19.json: 424 verses, 0 unscanned, 0 violations, 129.8 sec
 0-meter derivations: 0
 1-meter derivations: 411
 2-meter derivations: 13
@@ -444,9 +444,9 @@ wrote artifacts/explanations/19.json: 424 verses, 0 unscanned, 0 violations, 279
   1162: 65
   1163: 184
   merge: 3
-  522: 1147
+  522: 1142
   1173: 152
-  524: 51
+  524: 56
   1168: 6
   1167a: 33
   1167b: 9

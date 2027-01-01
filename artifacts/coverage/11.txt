@@ -848,7 +848,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/11.json: 847 verses, 0 unscanned, 0 violations, 654.6 sec
+wrote artifacts/explanations/11.json: 847 verses, 0 unscanned, 0 violations, 488.6 sec
 0-meter derivations: 0
 1-meter derivations: 828
 2-meter derivations: 19
@@ -871,9 +871,9 @@ wrote artifacts/explanations/11.json: 847 verses, 0 unscanned, 0 violations, 654
   1162: 134
   1163: 366
   merge: 12
-  522: 2269
+  522: 2262
   1173: 261
-  524: 96
+  524: 103
   1168: 27
   1167a: 114
   1167b: 16

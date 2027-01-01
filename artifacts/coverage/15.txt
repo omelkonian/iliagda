@@ -766,15 +766,15 @@ wrote artifacts/explanations/15.json: 746 verses, 0 unscanned, 0 violations, 477
   unwritten: NEVER FIRED
   longByNature: 3682
   shortByNature: 4575
-  byLexicon: 60
+  byLexicon: 56
   1160: 193
   1161: 39
   1162: 95
-  1163: 351
+  1163: 356
   merge: 12
-  522: 1975
+  522: 1966
   1173: 249
-  524: 79
+  524: 88
   1168: 9
   1167a: 78
   1167b: 11

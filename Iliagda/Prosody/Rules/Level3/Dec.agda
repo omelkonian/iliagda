@@ -95,6 +95,26 @@ module _ (⋯ : Flat Quantity × Context) (let fq , next = ⋯) where
   ... | yes (v∈ , la , q) = yes (there v∈ , la , q)
   ... | no  ¬∃            = no λ where (here {xs = _ ∷ _} _ , () , _) ; (there v∈ , la , q) → ¬∃ (v∈ , la , q)
 
+  -- ∃ vowel position s.t. FollowedByInner Q holds
+  ∃-vowel-followedByInner :
+    (Q? : ∀ ls → Dec (Q ls)) →
+    (ls : Letters) →
+    Dec (∃ λ (v∈ : Any Vowel ls) → FollowedByInner Q v∈)
+  ∃-vowel-followedByInner Q? [] = no λ ()
+  ∃-vowel-followedByInner Q? (l ∷ ls)
+    with ¿ Vowel l ¿
+  ... | yes vl
+    with Q? (ls ++ restOfWord next)
+  ... | yes q  = yes (here vl , q)
+  ... | no  ¬q
+    with ∃-vowel-followedByInner Q? ls
+  ... | yes (v∈ , q) = yes (there v∈ , q)
+  ... | no  ¬∃       = no λ where (here _ , q)   → ¬q q ; (there v∈ , q) → ¬∃ (v∈ , q)
+  ∃-vowel-followedByInner Q? (l ∷ ls) | no ¬vl
+    with ∃-vowel-followedByInner Q? ls
+  ... | yes (v∈ , q) = yes (there v∈ , q)
+  ... | no  ¬∃       = no λ where (here vl , _) → ¬vl vl ; (there v∈ , q) → ¬∃ (v∈ , q)
+
   ∃-vowel-followedByOuter :
     (Q? : ∀ ls → Dec (Q ls)) →
     (ls : Letters) →
@@ -115,26 +135,6 @@ module _ (⋯ : Flat Quantity × Context) (let fq , next = ⋯) where
   ... | yes (v∈ , q) = yes (there v∈ , q)
   ... | no  ¬∃       = no λ where
     (here vl , _) → ¬vl vl ; (there v∈ , q) → ¬∃ (v∈ , q)
-
--- ∃ vowel position s.t. FollowedByInner Q holds (no context needed)
-∃-vowel-followedByInner :
-  (Q? : ∀ ls → Dec (Q ls)) →
-  (ls : Letters) →
-  Dec (∃ λ (v∈ : Any Vowel ls) → FollowedByInner Q v∈)
-∃-vowel-followedByInner Q? [] = no λ ()
-∃-vowel-followedByInner Q? (l ∷ ls)
-  with ¿ Vowel l ¿
-... | yes vl
-  with Q? ls
-... | yes q  = yes (here vl , q)
-... | no  ¬q
-  with ∃-vowel-followedByInner Q? ls
-... | yes (v∈ , q) = yes (there v∈ , q)
-... | no  ¬∃       = no λ where (here _ , q)   → ¬q q ; (there v∈ , q) → ¬∃ (v∈ , q)
-∃-vowel-followedByInner Q? (l ∷ ls) | no ¬vl
-  with ∃-vowel-followedByInner Q? ls
-... | yes (v∈ , q) = yes (there v∈ , q)
-... | no  ¬∃       = no λ where (here vl , _) → ¬vl vl ; (there v∈ , q) → ¬∃ (v∈ , q)
 
 -- ** ~?′/~? decisions (parameterised by context)
 
@@ -184,7 +184,7 @@ module QuantityDec fq next (let ⋯ = fq , next) where
     where
     QED : _
     QED
-      with ∃-vowel-followedByInner MuteThenLiquid? (toList sy)
+      with ∃-vowel-followedByInner ⋯ MuteThenLiquid? (toList sy)
      ⊎-dec ∃-vowel-followedByOuter ⋯ MuteThenLiquid? (toList sy)
     ... | yes (inj₁ (v∈ , ml))
       = yes $ [524] v∈ refl (inj₁ ml)
@@ -206,7 +206,7 @@ module QuantityDec fq next (let ⋯ = fq , next) where
   ... | no  ¬1173 = no λ where
     ([1173] v∈ refl la sv) → ¬1173 (v∈ , la , sv)
   dec-~∗· sy | ⟫ single ·
-    with ∃-vowel-followedByInner MuteThenLiquid? (toList sy)
+    with ∃-vowel-followedByInner ⋯ MuteThenLiquid? (toList sy)
    ⊎-dec ∃-vowel-followedByOuter ⋯ MuteThenLiquid? (toList sy)
   ... | yes (inj₁ (v∈ , ml)) = yes $ [524] v∈ refl (inj₁ ml)
   ... | yes (inj₂ (v∈ , ml)) = yes $ [524] v∈ refl (inj₂ ml)

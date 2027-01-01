@@ -516,7 +516,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/22.json: 515 verses, 2 unscanned, 0 violations, 257.4 sec
+wrote artifacts/explanations/22.json: 515 verses, 2 unscanned, 0 violations, 288.8 sec
 0-meter derivations: 2
 1-meter derivations: 503
 2-meter derivations: 9
@@ -540,9 +540,9 @@ wrote artifacts/explanations/22.json: 515 verses, 2 unscanned, 0 violations, 257
   1162: 89
   1163: 220
   merge: 4
-  522: 1369
+  522: 1359
   1173: 163
-  524: 71
+  524: 81
   1168: 15
   1167a: 57
   1167b: 8

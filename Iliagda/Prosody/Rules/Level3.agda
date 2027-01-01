@@ -68,19 +68,22 @@ toLetters = λ where
   (inner sy)      → toList sy
   (outer (_ , w)) → unsyllables (unword w)
 
-FollowedByInner : (Q : Letters → Type) {P : Letter → Type} {ls : Letters} →
-  Any P ls → Type
-FollowedByInner Q = λ where
-  (here {xs = sys} _) → Q sys
-  (there p) → FollowedByInner Q p
+restOfWord : Context → Letters
+restOfWord = λ where
+  ∅          → []
+  (inner sy) → toList sy
+  (outer _)  → []
 
 module QuantityRules (⋯ : Flat Quantity × Context) (let mq , next = ⋯) where
 
-  FollowedBy FollowedByOuter : (Q : Letters → Type) {P : Letter → Type} {ls : Letters} →
+  FollowedBy FollowedByInner FollowedByOuter : (Q : Letters → Type) {P : Letter → Type} {ls : Letters} →
     Any P ls → Type
   FollowedBy Q = λ where
     (here {xs = sys} _) → Q (sys ++ toLetters next)
     (there p) → FollowedBy Q p
+  FollowedByInner Q = λ where
+    (here {xs = sys} _) → Q (sys ++ restOfWord next)
+    (there p) → FollowedByInner Q p
   FollowedByOuter Q = λ where
     (here {xs = []} _) → Q (toLetters next)
     (here {xs = _ ∷ _} _) → ⊥

@@ -238,16 +238,16 @@ module _ {⋯ : Flat Quantity × Context} where
   vowelFB (there v∈) q = vowelFB v∈ q
   vowelFB (here _) q = swVowel q
 
+  mtlInner : (v∈ : Any Vowel ls) → FollowedByInner MuteThenLiquid v∈
+    → Letter × Letter × Bool
+  mtlInner (there v∈) q = mtlInner v∈ q
+  mtlInner (here _) q = mtl q
+
   mtlOuter : (v∈ : Any Vowel ls) → FollowedByOuter MuteThenLiquid v∈
     → Letter × Letter × Bool
   mtlOuter (there v∈) q = mtlOuter v∈ q
   mtlOuter (here {xs = []} _) q = mtl q
   mtlOuter (here {xs = _ ∷ _} _) ()
-
-mtlInner : (v∈ : Any Vowel ls) → FollowedByInner MuteThenLiquid v∈
-  → Letter × Letter × Bool
-mtlInner (there v∈) q = mtlInner v∈ q
-mtlInner (here _) q = mtl q
 
 isOuter : Context → Bool
 isOuter = λ where
