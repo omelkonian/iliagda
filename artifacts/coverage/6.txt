@@ -530,7 +530,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/6.json: 529 verses, 0 unscanned, 0 violations, 301.7 sec
+wrote artifacts/explanations/6.json: 529 verses, 0 unscanned, 0 violations, 252.8 sec
 0-meter derivations: 0
 1-meter derivations: 509
 2-meter derivations: 16

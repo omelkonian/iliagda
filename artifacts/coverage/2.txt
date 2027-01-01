@@ -878,7 +878,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/2.json: 877 verses, 0 unscanned, 0 violations, 492.1 sec
+wrote artifacts/explanations/2.json: 877 verses, 0 unscanned, 0 violations, 419.7 sec
 0-meter derivations: 0
 1-meter derivations: 854
 2-meter derivations: 22

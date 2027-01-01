@@ -504,7 +504,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/20.json: 503 verses, 0 unscanned, 0 violations, 267.4 sec
+wrote artifacts/explanations/20.json: 503 verses, 0 unscanned, 0 violations, 230.7 sec
 0-meter derivations: 0
 1-meter derivations: 488
 2-meter derivations: 15

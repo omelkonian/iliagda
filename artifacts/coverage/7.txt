@@ -483,7 +483,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/7.json: 482 verses, 0 unscanned, 0 violations, 155.7 sec
+wrote artifacts/explanations/7.json: 482 verses, 0 unscanned, 0 violations, 208.5 sec
 0-meter derivations: 0
 1-meter derivations: 467
 2-meter derivations: 14
