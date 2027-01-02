@@ -4,6 +4,8 @@ module Site.Html (Scansion (..), Verse (..), bookPage) where
 import Data.Text (Text)
 import qualified Data.Text as T
 
+import Corpus (Poem (..))
+
 data Scansion = Scansion
   { sSyllables  :: [Text]
   , sWords      :: [Int]
@@ -19,8 +21,15 @@ data Verse = Verse
   , vRestored  :: Bool
   }
 
-bookLetters :: [Text]
-bookLetters = T.chunksOf 1 "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ"
+bookLetters :: Poem -> [Text]
+bookLetters = T.chunksOf 1 . \case
+  Iliad   -> "ΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ"
+  Odyssey -> "αβγδεζηθικλμνξοπρστυφχψω"
+
+poemTitle :: Poem -> Text
+poemTitle = \case
+  Iliad   -> "ΙΛΙΑΔΟΣ"
+  Odyssey -> "ΟΔΥΣΣΕΙΑΣ"
 
 greekNumerals :: [Text]
 greekNumerals = ["α´", "β´", "γ´", "δ´", "ε´", "ϛ´"]
@@ -166,25 +175,25 @@ blob i t
   | T.null t  = ""
   | otherwise = "<script type=\"application/json\" id=\"" <> i <> "\">" <> t <> "</script>\n"
 
-booksNav :: Text -> Maybe Int -> Text
-booksNav prefix current = T.concat
-  [ "<a href=\"" <> prefix <> tshow b <> ".html\""
-    <> (if Just b == current then " class=\"on\"" else "") <> ">" <> letter <> "</a>"
-  | (b, letter) <- zip [1 :: Int ..] bookLetters ]
+booksNav :: Poem -> Int -> Text
+booksNav poem current = T.concat
+  [ "<a href=\"" <> tshow b <> ".html\""
+    <> (if b == current then " class=\"on\"" else "") <> ">" <> letter <> "</a>"
+  | (b, letter) <- zip [1 ..] (bookLetters poem) ]
 
 homeLink :: Text -> Text
 homeLink root = "<a class=\"home\" href=\"" <> root <> "index.html\">Index</a>"
 
-bookPage :: Text -> Int -> [Verse] -> Text -> Text -> Text
-bookPage tpl b verses factsJson quotesJson = fill
+bookPage :: Text -> Poem -> Int -> [Verse] -> Text -> Text -> Text
+bookPage tpl poem b verses factsJson quotesJson = fill
   [ ("root", "../")
-  , ("tab", "Book " <> tshow b <> " \8211 Iliagda")
+  , ("tab", tshow poem <> " " <> tshow b <> " \8211 Iliagda")
   , ("title", title)
   , ("home", homeLink "../")
-  , ("nav", booksNav "" (Just b))
+  , ("nav", booksNav poem b)
   , ("body", T.concat (map verseHtml verses))
   , ("data", blob "facts" factsJson <> blob "quotes" quotesJson)
   ] tpl
-  where title = "ΙΛΙΑΔΟΣ " <> bookLetters !! (b - 1)
+  where title = poemTitle poem <> " " <> bookLetters poem !! (b - 1)
 
 

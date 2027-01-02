@@ -3,6 +3,7 @@ module Main where
 import Prelude hiding (Word)
 import Data.Char (isAlpha, toLower)
 import Data.List (inits, tails)
+import System.Environment (getArgs)
 import System.IO
 
 type Syllable = String
@@ -41,15 +42,19 @@ joinElided (w : ws) = w : joinElided ws
 joinElided []       = []
 
 syllabify :: String -> String
-syllabify = unwords . map (hyphenate . syllables) . joinElided . words . filter (`notElem` ",.;·")
-  where hyphenate = foldr1 (\s s' -> s <> "-" <> s')
+syllabify = unwords . map (hyphenate . syllables) . joinElided . words . map blank
+  where
+  blank c   = if c `elem` ",.;·—" then ' ' else c
+  hyphenate = foldr1 (\s s' -> s <> "-" <> s')
 
 main :: IO ()
-main = mapM_ book [1 .. 24 :: Int]
+main = do
+  [poem] <- getArgs
+  mapM_ (book ("artifacts/" <> poem)) [1 .. 24 :: Int]
   where
-  book n = do
-    verses <- lines <$> readUtf8 ("artifacts/raw/book_" <> show n <> ".txt")
-    writeUtf8 ("artifacts/syllabified/" <> show n <> ".txt") $ unlines (map syllabify verses)
+  book dir n = do
+    verses <- lines <$> readUtf8 (dir <> "/raw/book_" <> show n <> ".txt")
+    writeUtf8 (dir <> "/syllabified/" <> show n <> ".txt") $ unlines (map syllabify verses)
   readUtf8 path = do
     h <- openFile path ReadMode
     hSetEncoding h utf8

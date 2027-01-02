@@ -6,13 +6,12 @@ import qualified Data.Text as T
 import qualified Data.Text.IO as T
 import System.Directory (createDirectoryIfMissing, copyFile, listDirectory, doesFileExist)
 
-import Corpus (allBooks)
+import Corpus (Poem (..), poems, name, folder, books)
 import Explanation.ToJson (J (..), parseJson, (.:), jList, jText, jInt)
 import Site.Html
 
-restored :: [(Int, Int)]
-restored = [(8, 548), (8, 550), (8, 551), (8, 552),
-            (18, 604)]
+restored :: [(Poem, Int, Int)]
+restored = [(Iliad, b, n) | (b, n) <- [(8, 548), (8, 550), (8, 551), (8, 552), (18, 604)]]
 
 scansion :: J -> Scansion
 scansion j = Scansion
@@ -27,9 +26,9 @@ scansion j = Scansion
   locus f = jInt (f .: "i")
   rule f = jText (f .: "r")
 
-bookVerses :: Int -> [(Int, [[String]])] -> J -> [Verse]
-bookVerses b bookWords doc =
-  [ Verse n (maybe [] id (lookup n byNumber)) (map (map T.pack) ws) ((b, n) `elem` restored)
+bookVerses :: Poem -> Int -> [(Int, [[String]])] -> J -> [Verse]
+bookVerses poem b bookWords doc =
+  [ Verse n (maybe [] id (lookup n byNumber)) (map (map T.pack) ws) ((poem, b, n) `elem` restored)
   | (n, ws) <- bookWords ]
   where
   byNumber = [ (jInt (v .: "n"), map scansion (jList (v .: "s")))
@@ -51,29 +50,33 @@ quotesJson = do
 
 main :: IO ()
 main = do
-  createDirectoryIfMissing True "docs/books"
   tpl <- T.readFile "Site/book.html"
   quotes <- quotesJson
-  mapM_ (buildBook tpl quotes) (zip [1 ..] allBooks)
+  mapM_ (buildPoem tpl quotes) poems
   copyFile "Site/index.html" "docs/index.html"
   static <- listDirectory "Site/static"
   mapM_ (\f -> copyFile ("Site/static/" <> f) ("docs/" <> f)) static
   putStrLn "wrote docs/"
 
-buildBook :: Text -> Text -> (Int, [(Int, [[String]])]) -> IO (Int, Int)
-buildBook tpl quotes (b, bookWords) = do
-  let path = "artifacts/explanations/" <> show b <> ".json"
+buildPoem :: Text -> Text -> Poem -> IO ()
+buildPoem tpl quotes poem = do
+  createDirectoryIfMissing True ("docs/" <> name poem)
+  mapM_ (buildBook tpl quotes poem) (zip [1 ..] (books poem))
+
+buildBook :: Text -> Text -> Poem -> (Int, [(Int, [[String]])]) -> IO (Int, Int)
+buildBook tpl quotes poem (b, bookWords) = do
+  let path = folder poem <> "/explanations/" <> show b <> ".json"
   have <- doesFileExist path
   if not have
     then do
-      putStrLn $ "book " <> show b <> ": no artifact at " <> path <> ", skipped"
+      putStrLn $ show poem <> " " <> show b <> ": no artifact at " <> path <> ", skipped"
       pure (0, 0)
     else do
       raw <- T.readFile path
       doc <- either (fail . ((path <> ": ") <>)) pure (parseJson raw)
-      let vs = bookVerses b bookWords doc
+      let vs = bookVerses poem b bookWords doc
           un = length [() | v <- vs, null (vScansions v)]
-      T.writeFile ("docs/books/" <> show b <> ".html") (bookPage tpl b vs raw quotes)
-      putStrLn $ "book " <> show b <> ": " <> show (length vs) <> " verses, "
+      T.writeFile ("docs/" <> name poem <> "/" <> show b <> ".html") (bookPage tpl poem b vs raw quotes)
+      putStrLn $ show poem <> " " <> show b <> ": " <> show (length vs) <> " verses, "
               <> show un <> " unscanned"
       pure (length vs, un)

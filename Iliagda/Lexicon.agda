@@ -51,8 +51,50 @@ lexicon
   ∷ mkEntry [ ἀ ⨾ β ⨾ ρ ⨾ ό ⨾ τ ⨾ η ] (exact (from-start 0)) · -- Monro, Homeric Grammar, §370
   ∷ mkEntry [ ἀ ⨾ β ⨾ ρ ⨾ ο ⨾ τ ⨾ ά ⨾ ξ ⨾ ο ⨾ μ ⨾ ε ⨾ ν ] (exact (from-start 0)) · -- Monro, Homeric Grammar, pg.402 (on §370)
   ∷ mkEntry [ ἀ ⨾ ν ⨾ δ ⨾ ρ ⨾ ο ⨾ τ ⨾ ῆ ⨾ τ ] (prefix 0) · -- Monro, Homeric Grammar, §370; LSJ, s.v. ἀνδροτής
+  ∷ mkEntry [ κ ⨾ ή ⨾ ρ ⨾ υ ⨾ κ ] (prefix 1) ─ -- LSJ, s.v. κῆρυξ
+  ∷ mkEntry [ κ ⨾ η ⨾ ρ ⨾ ύ ⨾ κ ] (prefix 1) ─ -- LSJ, s.v. κῆρυξ
+  ∷ mkEntry [ π ⨾ α ⨾ σ ⨾ έ ⨾ ω ⨾ ν ] (exact (from-start 0)) ─ -- LSJ, s.v. πᾶς
+  ∷ mkEntry [ ἠ ⨾ γ ⨾ ί ⨾ ν ] (prefix 1) ─ -- LSJ, s.v. ἀγινέω
+  ∷ mkEntry [ ἀ ⨾ γ ⨾ ί ⨾ ν ] (prefix 1) ─ -- LSJ, s.v. ἀγινέω
+  ∷ mkEntry [ ἀ ⨾ γ ⨾ ι ⨾ ν ] (prefix 1) ─ -- LSJ, s.v. ἀγινέω
   -- (["φί","λε"]:ws) -> (["φη","λε"]:ws)
   -- (["ἐ","πεὶ"]:ws) -> (["η","πεὶ"]:ws)
+
+  -- from the Odyssey
+  ∷ mkEntry [ ἄ ⨾ ƛ ⨾ ƛ ⨾ α ] (exact (from-end 0)) · -- neuter plural, Pharr §656
+  ∷ mkEntry [ τ ⨾ ό ⨾ σ ⨾ σ ⨾ α ] (exact (from-end 0)) · -- neuter plural, Pharr §656
+  ∷ mkEntry [ π ⨾ ά ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) · -- neuter plural, Pharr §656; accusative singular, Pharr §598
+  ∷ mkEntry [ ἐ ⨾ ρ ⨾ ε ⨾ τ ⨾ μ ⨾ ὰ ] (exact (from-end 0)) · -- neuter plural, Pharr §656
+  ∷ mkEntry [ ἐ ⨾ ρ ⨾ ε ⨾ τ ⨾ μ ⨾ ά ] (exact (from-end 0)) · -- neuter plural, Pharr §656
+  ∷ mkEntry [ β ⨾ ά ⨾ ν ⨾ τ ⨾ α ] (exact (from-end 0)) · -- accusative singular, Pharr §598
+  ∷ mkEntry [ Ζ ⨾ η ⨾ ν ⨾ ὶ ] (exact (from-end 0)) · -- dative singular, as φρενί in Pharr §696
+  ∷ mkEntry [ Ζ ⨾ η ⨾ ν ⨾ ί ] (exact (from-end 0)) · -- dative singular, as φρενί in Pharr §696
+  ∷ mkEntry [ ἀ ⨾ ν ⨾ δ ⨾ ρ ⨾ ὶ ] (exact (from-end 0)) · -- Pharr §697
+  ∷ mkEntry [ ἀ ⨾ ν ⨾ δ ⨾ ρ ⨾ ί ] (exact (from-end 0)) · -- Pharr §697
+  ∷ mkEntry [ χ ⨾ ε ⨾ ρ ⨾ σ ⨾ ὶ ] (exact (from-end 0)) · -- Pharr §696
+  ∷ mkEntry [ χ ⨾ ε ⨾ ρ ⨾ σ ⨾ ί ] (exact (from-end 0)) · -- Pharr §696
+  ∷ mkEntry [ ἄ ⨾ μ ⨾ μ ⨾ ι ] (exact (from-end 0)) · -- Pharr §760
+  ∷ mkEntry [ σ ⨾ ὺ ] (exact (from-end 0)) · -- Pharr §760; LSJ, s.v. σύ
+  ∷ mkEntry [ σ ⨾ ύ ] (exact (from-end 0)) · -- Pharr §760; LSJ, s.v. σύ
+  ∷ mkEntry [ τ ⨾ ι ] (exact (from-end 0)) · -- Pharr §769
+  ∷ mkEntry [ τ ⨾ ί ] (exact (from-end 0)) · -- Pharr §769
+  ∷ mkEntry [ κ ⨾ α ⨾ τ ⨾ ὰ ] (exact (from-end 0)) · -- LSJ, s.v. κατά
+  ∷ mkEntry [ κ ⨾ α ⨾ τ ⨾ ά ] (exact (from-end 0)) · -- LSJ, s.v. κατά
+  ∷ mkEntry [ ἀ ⨾ μ ⨾ φ ⨾ ί ] (exact (from-end 0)) · -- Pharr pg.345
+  ∷ mkEntry [ ἐ ⨾ π ⨾ ι ⨾ φ ⨾ ρ ] (prefix 1) · -- elided in ἐπ᾽ ὤμων (Pharr §575), hence short
+  ∷ mkEntry [ ἄ ⨾ ρ ⨾ α ] (exact (from-end 0)) · -- LSJ, s.v. ἄρα
+  ∷ mkEntry [ ἄ ⨾ γ ⨾ χ ⨾ ι ] (exact (from-end 0)) · -- LSJ, s.v. ἄγχι
+  ∷ mkEntry [ ἀ ⨾ π ⨾ ο ⨾ ν ⨾ ό ⨾ σ ⨾ φ ⨾ ι ] (exact (from-end 0)) · -- Pharr pg.347
+  ∷ mkEntry [ μ ⨾ έ ⨾ ƛ ⨾ ι ] (exact (from-end 0)) · -- LSJ, s.v. μέλι
+  ∷ mkEntry [ δ ⨾ ά ⨾ κ ⨾ ρ ⨾ υ ] (prefix 0) · -- as δακρυπλώω in Cunliffe
+  ∷ mkEntry [ δ ⨾ α ⨾ κ ⨾ ρ ⨾ υ ] (prefix 0) · -- Cunliffe, s.v. δακρυπλώω
+  ∷ mkEntry [ δ ⨾ α ⨾ κ ⨾ ρ ⨾ ύ ] (prefix 0) · -- as δακρυπλώω in Cunliffe
+  ∷ mkEntry [ χ ⨾ ρ ⨾ ύ ⨾ σ ] (prefix 0) ─ -- Cunliffe, s.v. χρύσεος
+  ∷ mkEntry [ χ ⨾ ρ ⨾ υ ⨾ σ ] (prefix 0) ─ -- Cunliffe, s.v. χρύσεος
+  ∷ mkEntry [ ὑ ⨾ μ ⨾ έ ⨾ α ⨾ ς ] (exact (from-start 0)) ─ -- Pharr §760
+  ∷ mkEntry [ ὑ ⨾ μ ⨾ έ ⨾ ω ⨾ ν ] (exact (from-start 0)) ─ -- Pharr §760
+  ∷ mkEntry [ σ ⨾ υ ⨾ κ ⨾ έ ] (prefix 0) ─ -- Cunliffe, s.v. συκέη
+  ∷ mkEntry [ ἴ ⨾ σ ⨾ α ⨾ σ ⨾ ι ] (prefix 1) ─ -- Cunliffe, s.v. ἴσασι
   ∷ []
 
 stripProclitic : Letters → Letters
@@ -105,6 +147,10 @@ open LexHit public
   ⨾ [ Ζ ⨾ έ ⨾ ƛ ⨾ ε ⨾ ι ⨾ α ⨾ ν ]
   ⨾ [ Ζ ⨾ ε ⨾ ƛ ⨾ ε ⨾ ί ⨾ η ⨾ ς ]
   ⨾ [ Ζ ⨾ ε ⨾ ƛ ⨾ ε ⨾ ί ⨾ η ⨾ ς ]
+  -- from the Odyssey
+  ⨾ [ Ζ ⨾ ά ⨾ κ ⨾ υ ⨾ ν ⨾ θ ⨾ ο ⨾ ς ]
+  ⨾ [ Ζ ⨾ α ⨾ κ ⨾ ύ ⨾ ν ⨾ θ ⨾ ο ⨾ υ ]
+  ⨾ [ Ζ ⨾ α ⨾ κ ⨾ ύ ⨾ ν ⨾ θ ⨾ ῳ ]
   ]
 
 -- Monro, Homeric Grammar, §370; LSJ, s.v. Σκάμανδρος
@@ -120,4 +166,6 @@ open LexHit public
   ⨾ [ Σ ⨾ κ ⨾ ά ⨾ μ ⨾ α ⨾ ν ⨾ δ ⨾ ρ ⨾ ο ⨾ ς ]
   ⨾ [ Σ ⨾ κ ⨾ ά ⨾ μ ⨾ α ⨾ ν ⨾ δ ⨾ ρ ⨾ ε ]
   ⨾ [ Σ ⨾ κ ⨾ ά ⨾ μ ⨾ α ⨾ ν ⨾ δ ⨾ ρ ⨾ ο ⨾ ς ]
+  -- from the Odyssey; Pape, LSJ, s.v. σκέπαρνον
+  ⨾ [ σ ⨾ κ ⨾ έ ⨾ π ⨾ α ⨾ ρ ⨾ ν ⨾ ο ⨾ ν ]
   ]

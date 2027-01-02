@@ -34,6 +34,10 @@ readings
   -- ** DB-Monro pg.343 footnote
   -- ∷ deletion [ ἀ ⨾ ν ⨾ δ ; ρ ⨾ ο ⨾ τ ⨾ ῆ ⨾ τ ⨾ α ] 1
   -- ∷ deletion [ ἀ ⨾ ν ⨾ δ ; ρ ⨾ ο ⨾ τ ⨾ ῆ ⨾ τ ⨾ ά ] 1
+
+  -- from the Odyssey
+  ∷ unwritten [ ἔ ⨾ δ ⨾ ε ⨾ ι ⨾ σ ⨾ α ⨾ ν ] ϝ 1 1 -- LSJ, s.v. δείδω
+  ∷ unwritten [ ὑ ⨾ π ⨾ ο ⨾ δ ⨾ ε ⨾ ί ⨾ σ ⨾ α ⨾ σ ⨾ α ] ϝ 2 1 -- LSJ, s.v. δείδω, ὑποδείδω
   ∷ []
 
 -- ** looking up readings
