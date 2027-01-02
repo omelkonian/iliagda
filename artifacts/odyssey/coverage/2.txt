@@ -4,7 +4,7 @@
 2.4: ✓ [1]
 2.5: ✓ [2]
 2.6: ✓ [1]
-2.7: ×
+2.7: ✓ [1]
 2.8: ✓ [1]
 2.9: ✓ [1]
 2.10: ✓ [1]
@@ -207,7 +207,7 @@
 2.207: ✓ [2]
 2.208: ✓ [1]
 2.209: ✓ [1]
-2.210: ✓ [2]
+2.210: ✓ [1]
 2.211: ✓ [1]
 2.212: ✓ [2]
 2.213: ✓ [1]
@@ -280,7 +280,7 @@
 2.280: ✓ [1]
 2.281: ✓ [2]
 2.282: ✓ [1]
-2.283: ✓ [1,2]
+2.283: ✓ [1]
 2.284: ✓ [1]
 2.285: ✓ [1]
 2.286: ✓ [1]
@@ -373,7 +373,7 @@
 2.373: ✓ [1]
 2.374: ✓ [1]
 2.375: ✓ [2]
-2.376: ✓ [1]
+2.376: ✓ [2]
 2.377: ✓ [1]
 2.378: ✓ [1]
 2.379: ✓ [1]
@@ -435,30 +435,30 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/2.json: 434 verses, 1 unscanned, 0 violations, 228.0 sec
-0-meter derivations: 1
-1-meter derivations: 422
-2-meter derivations: 10
+wrote artifacts/odyssey/explanations/2.json: 434 verses, 0 unscanned, 0 violations, 207.2 sec
+0-meter derivations: 0
+1-meter derivations: 424
+2-meter derivations: 9
 3-meter derivations: 1
 
-1-parse derivations: 360
-2-parse derivations: 80
+1-parse derivations: 361
+2-parse derivations: 79
 3-parse derivations: 0
 4-parse derivations: 5
 
   unwritten: NEVER FIRED
-  longByNature: 2309
+  longByNature: 2312
   shortByNature: 2540
-  byLexicon: 31
-  1160: 100
+  byLexicon: 100
+  1160: 99
   1161: 14
-  1162: 75
-  1163: 184
-  merge: 3
-  522: 1102
+  1162: 101
+  1163: 183
+  merge: 4
+  522: 1098
   1173: 196
-  524: 56
+  524: 58
   1168: 6
-  1167a: 20
-  1167b: 9
-  1184: 203
+  1167a: 21
+  1167b: 8
+  1184: 202

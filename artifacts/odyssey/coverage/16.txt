@@ -119,7 +119,7 @@
 16.120: ✓ [1]
 16.121: ✓ [1]
 16.122: ✓ [1]
-16.123: ✓ [1]
+16.123: ✓ [1,2]
 16.124: ✓ [1]
 16.125: ✓ [1]
 16.126: ✓ [1]
@@ -144,7 +144,7 @@
 16.145: ✓ [1]
 16.146: ✓ [1]
 16.147: ✓ [1]
-16.148: ×
+16.148: ✓ [2]
 16.149: ✓ [1]
 16.150: ✓ [1]
 16.151: ✓ [1]
@@ -481,29 +481,29 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/16.json: 480 verses, 1 unscanned, 0 violations, 253.3 sec
-0-meter derivations: 1
+wrote artifacts/odyssey/explanations/16.json: 480 verses, 0 unscanned, 0 violations, 239.3 sec
+0-meter derivations: 0
 1-meter derivations: 476
-2-meter derivations: 3
+2-meter derivations: 4
 
 1-parse derivations: 398
-2-parse derivations: 75
+2-parse derivations: 77
 3-parse derivations: 1
 4-parse derivations: 8
 
   unwritten: 1
-  longByNature: 2431
-  shortByNature: 2720
-  byLexicon: 41
-  1160: 124
+  longByNature: 2446
+  shortByNature: 2728
+  byLexicon: 114
+  1160: 125
   1161: 21
-  1162: 95
-  1163: 209
-  merge: 8
-  522: 1206
-  1173: 168
-  524: 44
+  1162: 114
+  1163: 211
+  merge: 5
+  522: 1204
+  1173: 170
+  524: 50
   1168: 12
   1167a: 31
-  1167b: 4
-  1184: 263
+  1167b: 5
+  1184: 264

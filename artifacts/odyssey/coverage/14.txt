@@ -251,7 +251,7 @@
 14.251: ✓ [1]
 14.252: ✓ [2]
 14.253: ✓ [4]
-14.254: ✓ [2]
+14.254: ✓ [1]
 14.255: ✓ [2]
 14.256: ✓ [1]
 14.257: ✓ [1]
@@ -346,7 +346,7 @@
 14.346: ✓ [1]
 14.347: ✓ [1]
 14.348: ✓ [1]
-14.349: ✓ [2]
+14.349: ✓ [1]
 14.350: ✓ [2]
 14.351: ✓ [1]
 14.352: ✓ [1]
@@ -408,7 +408,7 @@
 14.408: ✓ [1]
 14.409: ✓ [1]
 14.410: ✓ [1]
-14.411: ✓ [2]
+14.411: ✓ [1]
 14.412: ✓ [1]
 14.413: ✓ [1]
 14.414: ✓ [2]
@@ -431,7 +431,7 @@
 14.431: ✓ [1]
 14.432: ✓ [1]
 14.433: ✓ [1]
-14.434: ✓ [2]
+14.434: ✓ [1]
 14.435: ✓ [1]
 14.436: ✓ [1]
 14.437: ✓ [1]
@@ -470,7 +470,7 @@
 14.470: ✓ [1]
 14.471: ✓ [1]
 14.472: ✓ [1]
-14.473: ✓ [2]
+14.473: ✓ [1]
 14.474: ✓ [1]
 14.475: ✓ [1]
 14.476: ✓ [1]
@@ -534,13 +534,13 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/14.json: 533 verses, 0 unscanned, 0 violations, 303.5 sec
+wrote artifacts/odyssey/explanations/14.json: 533 verses, 0 unscanned, 0 violations, 304.2 sec
 0-meter derivations: 0
 1-meter derivations: 524
 2-meter derivations: 9
 
-1-parse derivations: 422
-2-parse derivations: 109
+1-parse derivations: 427
+2-parse derivations: 104
 3-parse derivations: 0
 4-parse derivations: 8
 5-parse derivations: 0
@@ -551,16 +551,16 @@ wrote artifacts/odyssey/explanations/14.json: 533 verses, 0 unscanned, 0 violati
   unwritten: NEVER FIRED
   longByNature: 2683
   shortByNature: 3136
-  byLexicon: 40
+  byLexicon: 91
   1160: 129
   1161: 16
-  1162: 90
+  1162: 106
   1163: 234
   merge: 8
-  522: 1433
+  522: 1431
   1173: 194
-  524: 52
+  524: 54
   1168: 10
-  1167a: 46
-  1167b: 10
+  1167a: 50
+  1167b: 11
   1184: 276

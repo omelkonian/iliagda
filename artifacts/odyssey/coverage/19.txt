@@ -128,7 +128,7 @@
 19.128: ✓ [2]
 19.129: ✓ [1]
 19.130: ✓ [1]
-19.131: ✓ [1]
+19.131: ✓ [1,2]
 19.132: ✓ [1]
 19.133: ✓ [1]
 19.134: ✓ [2]
@@ -181,7 +181,7 @@
 19.181: ✓ [1]
 19.182: ✓ [1]
 19.183: ✓ [2]
-19.184: ✓ [2]
+19.184: ✓ [4]
 19.185: ✓ [1]
 19.186: ✓ [2]
 19.187: ✓ [1]
@@ -358,11 +358,11 @@
 19.358: ✓ [1]
 19.359: ✓ [1]
 19.360: ✓ [1]
-19.361: ×
+19.361: ✓ [1]
 19.362: ✓ [1]
 19.363: ✓ [1]
 19.364: ✓ [1]
-19.365: ×
+19.365: ✓ [1]
 19.366: ✓ [1]
 19.367: ✓ [2]
 19.368: ✓ [1]
@@ -444,7 +444,7 @@
 19.444: ✓ [1]
 19.445: ✓ [1]
 19.446: ✓ [2]
-19.447: ✓ [1]
+19.447: ✓ [2]
 19.448: ✓ [1]
 19.449: ✓ [1]
 19.450: ✓ [1]
@@ -504,7 +504,7 @@
 19.504: ✓ [1]
 19.505: ✓ [1]
 19.506: ✓ [1]
-19.507: ✓ [2]
+19.507: ✓ [1]
 19.508: ✓ [1]
 19.509: ✓ [1]
 19.510: ✓ [1]
@@ -605,33 +605,33 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/19.json: 604 verses, 2 unscanned, 0 violations, 374.8 sec
-0-meter derivations: 2
-1-meter derivations: 592
-2-meter derivations: 10
+wrote artifacts/odyssey/explanations/19.json: 604 verses, 0 unscanned, 0 violations, 381.3 sec
+0-meter derivations: 0
+1-meter derivations: 593
+2-meter derivations: 11
 
-1-parse derivations: 466
+1-parse derivations: 468
 2-parse derivations: 128
 3-parse derivations: 2
-4-parse derivations: 12
+4-parse derivations: 13
 5-parse derivations: 0
 6-parse derivations: 0
 7-parse derivations: 0
 8-parse derivations: 4
 
   unwritten: NEVER FIRED
-  longByNature: 3098
-  shortByNature: 3528
-  byLexicon: 41
+  longByNature: 3115
+  shortByNature: 3542
+  byLexicon: 117
   1160: 148
   1161: 13
-  1162: 89
-  1163: 264
-  merge: 14
-  522: 1475
-  1173: 230
-  524: 72
+  1162: 110
+  1163: 266
+  merge: 13
+  522: 1473
+  1173: 231
+  524: 80
   1168: 14
-  1167a: 41
+  1167a: 44
   1167b: 5
-  1184: 327
+  1184: 328

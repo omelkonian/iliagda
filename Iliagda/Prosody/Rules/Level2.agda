@@ -98,6 +98,16 @@ IsCompound sys = stripProclitic (unsyllables sys) ∈
   ⨾ [ α ⨾ ἴ ⨾ θ ⨾ ε ]
   -- INCOMPLETE: add as needed
   -- c.f. https://el.wiktionary.org/wiki/ὅδε
+
+  -- from the Odyssey
+  ⨾ [ τ ⨾ ο ⨾ ι ⨾ ή ⨾ δ ⨾ ε ] -- Pharr §775
+  ⨾ [ τ ⨾ ο ⨾ ι ⨾ ο ⨾ ί ⨾ δ ⨾ ε ] -- Pharr §775
+  ⨾ [ τ ⨾ ο ⨾ ι ⨾ α ⨾ ί ⨾ δ ⨾ ε ] -- Pharr §775
+  ⨾ [ τ ⨾ ο ⨾ ι ⨾ ο ⨾ ύ ⨾ σ ⨾ δ ⨾ ε ] -- Pharr §775
+  ⨾ [ τ ⨾ ο ⨾ σ ⨾ σ ⨾ ή ⨾ ν ⨾ δ ⨾ ε ] -- Pharr §775
+  ⨾ [ ἀ ⨾ γ ⨾ ο ⨾ ρ ⨾ ή ⨾ ν ⨾ δ ⨾ ε ] -- Pharr §713
+  ⨾ [ ε ⨾ ἴ ⨾ τ ⨾ ε ] -- as οὔτε in Pharr §1165
+  ⨾ [ ὥ ⨾ σ ⨾ τ ⨾ ε ] -- as οὔτε in Pharr §1165
   ]
 
 data ApparentException : Syllables n → Type where

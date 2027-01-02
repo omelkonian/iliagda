@@ -248,7 +248,7 @@
 13.248: ✓ [2]
 13.249: ✓ [1]
 13.250: ✓ [1]
-13.251: ✓ [1,2]
+13.251: ✓ [1,1]
 13.252: ✓ [1]
 13.253: ✓ [1]
 13.254: ✓ [1]
@@ -380,7 +380,7 @@
 13.380: ✓ [1]
 13.381: ✓ [2]
 13.382: ✓ [2]
-13.383: ✓ [1]
+13.383: ✓ [2]
 13.384: ✓ [1]
 13.385: ✓ [2]
 13.386: ✓ [1]
@@ -838,7 +838,7 @@
 
 ** STATS **
 
-wrote artifacts/explanations/13.json: 837 verses, 0 unscanned, 0 violations, 426.9 sec
+wrote artifacts/iliad/explanations/13.json: 837 verses, 0 unscanned, 0 violations, 439.4 sec
 0-meter derivations: 0
 1-meter derivations: 819
 2-meter derivations: 17
@@ -850,18 +850,18 @@ wrote artifacts/explanations/13.json: 837 verses, 0 unscanned, 0 violations, 426
 4-parse derivations: 16
 
   unwritten: 1
-  longByNature: 3988
-  shortByNature: 5034
-  byLexicon: 89
+  longByNature: 3986
+  shortByNature: 5032
+  byLexicon: 176
   1160: 163
   1161: 42
-  1162: 112
+  1162: 140
   1163: 347
-  merge: 6
-  522: 2271
+  merge: 8
+  522: 2266
   1173: 284
-  524: 90
+  524: 94
   1168: 12
-  1167a: 95
+  1167a: 97
   1167b: 14
   1184: 402

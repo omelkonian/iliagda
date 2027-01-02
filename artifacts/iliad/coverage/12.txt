@@ -128,7 +128,7 @@
 12.128: ✓ [1]
 12.129: ✓ [4]
 12.130: ✓ [4]
-12.131: ✓ [1]
+12.131: ✓ [2]
 12.132: ✓ [2]
 12.133: ✓ [1]
 12.134: ✓ [1]
@@ -344,7 +344,7 @@
 12.344: ✓ [1]
 12.345: ✓ [1]
 12.346: ✓ [1,2]
-12.347: ✓ [2]
+12.347: ✓ [4]
 12.348: ✓ [1]
 12.349: ✓ [1]
 12.350: ✓ [2]
@@ -357,7 +357,7 @@
 12.357: ✓ [1]
 12.358: ✓ [1]
 12.359: ✓ [1,2]
-12.360: ✓ [2]
+12.360: ✓ [4]
 12.361: ✓ [1]
 12.362: ✓ [1]
 12.363: ✓ [2]
@@ -424,7 +424,7 @@
 12.424: ✓ [1]
 12.425: ✓ [1]
 12.426: ✓ [1]
-12.427: ✓ [1]
+12.427: ✓ [2]
 12.428: ✓ [1]
 12.429: ✓ [1]
 12.430: ✓ [1]
@@ -472,15 +472,15 @@
 
 ** STATS **
 
-wrote artifacts/explanations/12.json: 471 verses, 0 unscanned, 0 violations, 230.2 sec
+wrote artifacts/iliad/explanations/12.json: 471 verses, 0 unscanned, 0 violations, 254.7 sec
 0-meter derivations: 0
 1-meter derivations: 457
 2-meter derivations: 14
 
-1-parse derivations: 385
+1-parse derivations: 383
 2-parse derivations: 86
 3-parse derivations: 0
-4-parse derivations: 13
+4-parse derivations: 15
 5-parse derivations: 0
 6-parse derivations: 0
 7-parse derivations: 0
@@ -489,16 +489,16 @@ wrote artifacts/explanations/12.json: 471 verses, 0 unscanned, 0 violations, 230
   unwritten: 2
   longByNature: 2273
   shortByNature: 2757
-  byLexicon: 34
+  byLexicon: 72
   1160: 83
   1161: 30
-  1162: 86
+  1162: 103
   1163: 228
   merge: 5
-  522: 1316
+  522: 1312
   1173: 133
   524: 63
   1168: 10
-  1167a: 52
+  1167a: 56
   1167b: 10
   1184: 230

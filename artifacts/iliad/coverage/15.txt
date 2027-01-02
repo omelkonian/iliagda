@@ -58,7 +58,7 @@
 15.58: ✓ [1]
 15.59: ✓ [1]
 15.60: ✓ [1]
-15.61: ✓ [1]
+15.61: ✓ [2]
 15.62: ✓ [1]
 15.63: ✓ [1]
 15.64: ✓ [4]
@@ -101,7 +101,7 @@
 15.101: ✓ [1]
 15.102: ✓ [1]
 15.103: ✓ [1]
-15.104: ✓ [2]
+15.104: ✓ [1]
 15.105: ✓ [2]
 15.106: ✓ [4]
 15.107: ✓ [1]
@@ -160,7 +160,7 @@
 15.160: ✓ [1]
 15.161: ✓ [2]
 15.162: ✓ [1]
-15.163: ✓ [1]
+15.163: ✓ [2]
 15.164: ✓ [2]
 15.165: ✓ [2]
 15.166: ✓ [1]
@@ -253,7 +253,7 @@
 15.253: ✓ [2]
 15.254: ✓ [1]
 15.255: ✓ [1]
-15.256: ✓ [2,1]
+15.256: ✓ [2]
 15.257: ✓ [1]
 15.258: ✓ [1]
 15.259: ✓ [1]
@@ -540,7 +540,7 @@
 15.540: ✓ [1]
 15.541: ✓ [1]
 15.542: ✓ [1]
-15.543: ✓ [4]
+15.543: ✓ [8]
 15.544: ✓ [1]
 15.545: ✓ [1]
 15.546: ✓ [1]
@@ -559,7 +559,7 @@
 15.559: ✓ [1]
 15.560: ✓ [1]
 15.561: ✓ [1]
-15.562: ✓ [2]
+15.562: ✓ [4]
 15.563: ✓ [1]
 15.564: ✓ [1]
 15.565: ✓ [1]
@@ -747,35 +747,35 @@
 
 ** STATS **
 
-wrote artifacts/explanations/15.json: 746 verses, 0 unscanned, 0 violations, 4777.6 sec
+wrote artifacts/iliad/explanations/15.json: 746 verses, 0 unscanned, 0 violations, 377.9 sec
 0-meter derivations: 0
-1-meter derivations: 727
-2-meter derivations: 15
+1-meter derivations: 728
+2-meter derivations: 14
 3-meter derivations: 3
 4-meter derivations: 1
 
-1-parse derivations: 592
+1-parse derivations: 590
 2-parse derivations: 158
 3-parse derivations: 0
 4-parse derivations: 19
 5-parse derivations: 0
 6-parse derivations: 0
 7-parse derivations: 0
-8-parse derivations: 1
+8-parse derivations: 2
 
   unwritten: NEVER FIRED
-  longByNature: 3682
-  shortByNature: 4575
-  byLexicon: 56
+  longByNature: 3680
+  shortByNature: 4567
+  byLexicon: 112
   1160: 193
   1161: 39
-  1162: 95
-  1163: 356
+  1162: 110
+  1163: 355
   merge: 12
-  522: 1966
+  522: 1959
   1173: 249
   524: 88
   1168: 9
-  1167a: 78
-  1167b: 11
-  1184: 363
+  1167a: 83
+  1167b: 10
+  1184: 362

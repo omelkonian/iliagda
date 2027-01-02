@@ -115,7 +115,7 @@
 6.115: ✓ [1]
 6.116: ✓ [1]
 6.117: ✓ [1]
-6.118: ✓ [1]
+6.118: ✓ [2]
 6.119: ✓ [1]
 6.120: ✓ [1]
 6.121: ✓ [1]
@@ -202,7 +202,7 @@
 6.202: ✓ [1]
 6.203: ✓ [1]
 6.204: ✓ [2]
-6.205: ×
+6.205: ✓ [1]
 6.206: ✓ [1]
 6.207: ✓ [1]
 6.208: ✓ [1]
@@ -332,29 +332,29 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/6.json: 331 verses, 1 unscanned, 0 violations, 116.7 sec
-0-meter derivations: 1
-1-meter derivations: 324
+wrote artifacts/odyssey/explanations/6.json: 331 verses, 0 unscanned, 0 violations, 189.2 sec
+0-meter derivations: 0
+1-meter derivations: 325
 2-meter derivations: 6
 
 1-parse derivations: 259
-2-parse derivations: 67
+2-parse derivations: 68
 3-parse derivations: 0
 4-parse derivations: 10
 
   unwritten: NEVER FIRED
-  longByNature: 1765
-  shortByNature: 1784
-  byLexicon: 36
+  longByNature: 1767
+  shortByNature: 1788
+  byLexicon: 69
   1160: 69
   1161: 11
-  1162: 38
+  1162: 56
   1163: 169
-  merge: 4
-  522: 815
-  1173: 131
+  merge: 6
+  522: 818
+  1173: 133
   524: 40
   1168: 9
-  1167a: 26
+  1167a: 27
   1167b: 2
-  1184: 155
+  1184: 156

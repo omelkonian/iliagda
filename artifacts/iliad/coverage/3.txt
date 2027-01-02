@@ -150,7 +150,7 @@
 3.150: ✓ [1]
 3.151: ✓ [1]
 3.152: ✓ [2]
-3.153: ✓ [1]
+3.153: ✓ [2]
 3.154: ✓ [1]
 3.155: ✓ [1]
 3.156: ✓ [1]
@@ -245,7 +245,7 @@
 3.245: ✓ [1]
 3.246: ✓ [2]
 3.247: ✓ [2]
-3.248: ✓ [2,2,2]
+3.248: ✓ [2,2]
 3.249: ✓ [1]
 3.250: ✓ [1]
 3.251: ✓ [1]
@@ -462,30 +462,30 @@
 
 ** STATS **
 
-wrote artifacts/explanations/3.json: 461 verses, 0 unscanned, 0 violations, 191.2 sec
+wrote artifacts/iliad/explanations/3.json: 461 verses, 0 unscanned, 0 violations, 244.7 sec
 0-meter derivations: 0
 1-meter derivations: 450
-2-meter derivations: 8
-3-meter derivations: 3
+2-meter derivations: 9
+3-meter derivations: 2
 
-1-parse derivations: 374
+1-parse derivations: 373
 2-parse derivations: 85
 3-parse derivations: 0
 4-parse derivations: 16
 
   unwritten: 2
-  longByNature: 2343
-  shortByNature: 2682
-  byLexicon: 38
-  1160: 103
+  longByNature: 2338
+  shortByNature: 2678
+  byLexicon: 71
+  1160: 102
   1161: 13
-  1162: 69
-  1163: 223
-  merge: 6
-  522: 1209
-  1173: 162
-  524: 40
-  1168: 19
-  1167a: 46
+  1162: 79
+  1163: 221
+  merge: 7
+  522: 1205
+  1173: 161
+  524: 41
+  1168: 18
+  1167a: 45
   1167b: 9
-  1184: 238
+  1184: 237

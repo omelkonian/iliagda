@@ -7,7 +7,7 @@
 20.7: ✓ [1]
 20.8: ✓ [1]
 20.9: ✓ [1]
-20.10: ✓ [1]
+20.10: ✓ [2]
 20.11: ✓ [1]
 20.12: ✓ [2]
 20.13: ✓ [2]
@@ -88,7 +88,7 @@
 20.88: ✓ [1]
 20.89: ✓ [1]
 20.90: ✓ [1]
-20.91: ✓ [2,2]
+20.91: ✓ [2]
 20.92: ✓ [1]
 20.93: ✓ [1]
 20.94: ✓ [1]
@@ -164,7 +164,7 @@
 20.164: ✓ [1,2]
 20.165: ✓ [1]
 20.166: ✓ [4,2]
-20.167: ✓ [2]
+20.167: ✓ [1]
 20.168: ×
 20.169: ✓ [2,2]
 20.170: ✓ [1]
@@ -180,7 +180,7 @@
 20.180: ✓ [1]
 20.181: ✓ [1]
 20.182: ✓ [1]
-20.183: ✓ [1]
+20.183: ✓ [2]
 20.184: ✓ [1]
 20.185: ✓ [1]
 20.186: ✓ [1]
@@ -246,7 +246,7 @@
 20.246: ✓ [1]
 20.247: ✓ [1]
 20.248: ✓ [1]
-20.249: ✓ [1]
+20.249: ✓ [2]
 20.250: ✓ [1]
 20.251: ✓ [1]
 20.252: ✓ [1]
@@ -395,29 +395,29 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/20.json: 394 verses, 1 unscanned, 0 violations, 156.5 sec
+wrote artifacts/odyssey/explanations/20.json: 394 verses, 1 unscanned, 0 violations, 172.3 sec
 0-meter derivations: 1
-1-meter derivations: 384
-2-meter derivations: 9
+1-meter derivations: 385
+2-meter derivations: 8
 
-1-parse derivations: 330
-2-parse derivations: 64
+1-parse derivations: 328
+2-parse derivations: 65
 3-parse derivations: 0
 4-parse derivations: 8
 
   unwritten: NEVER FIRED
-  longByNature: 2049
-  shortByNature: 2238
-  byLexicon: 24
+  longByNature: 2045
+  shortByNature: 2231
+  byLexicon: 80
   1160: 120
   1161: 16
-  1162: 64
+  1162: 78
   1163: 188
   merge: 5
-  522: 971
+  522: 966
   1173: 125
   524: 51
   1168: 7
-  1167a: 30
+  1167a: 34
   1167b: 4
   1184: 203

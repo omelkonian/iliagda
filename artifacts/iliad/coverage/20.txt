@@ -261,7 +261,7 @@
 20.261: ✓ [1]
 20.262: ✓ [1]
 20.263: ✓ [1]
-20.264: ✓ [1]
+20.264: ✓ [2]
 20.265: ✓ [1]
 20.266: ✓ [2]
 20.267: ✓ [1,1]
@@ -374,7 +374,7 @@
 20.374: ✓ [1]
 20.375: ✓ [1]
 20.376: ✓ [2]
-20.377: ✓ [1]
+20.377: ✓ [2]
 20.378: ✓ [2,1]
 20.379: ✓ [1]
 20.380: ✓ [2]
@@ -394,7 +394,7 @@
 20.394: ✓ [1]
 20.395: ✓ [2,1]
 20.396: ✓ [1]
-20.397: ✓ [1]
+20.397: ✓ [2]
 20.398: ✓ [1]
 20.399: ✓ [2]
 20.400: ✓ [1]
@@ -464,7 +464,7 @@
 20.464: ✓ [1]
 20.465: ✓ [1]
 20.466: ✓ [1]
-20.467: ✓ [1]
+20.467: ✓ [2]
 20.468: ✓ [1]
 20.469: ✓ [1]
 20.470: ✓ [1]
@@ -504,29 +504,29 @@
 
 ** STATS **
 
-wrote artifacts/explanations/20.json: 503 verses, 0 unscanned, 0 violations, 230.7 sec
+wrote artifacts/iliad/explanations/20.json: 503 verses, 0 unscanned, 0 violations, 226.8 sec
 0-meter derivations: 0
 1-meter derivations: 488
 2-meter derivations: 15
 
-1-parse derivations: 414
-2-parse derivations: 99
+1-parse derivations: 410
+2-parse derivations: 103
 3-parse derivations: 0
 4-parse derivations: 5
 
   unwritten: 2
   longByNature: 2484
   shortByNature: 3012
-  byLexicon: 52
+  byLexicon: 95
   1160: 104
   1161: 45
-  1162: 92
+  1162: 104
   1163: 211
   merge: 9
-  522: 1339
+  522: 1335
   1173: 169
   524: 48
   1168: 14
-  1167a: 50
+  1167a: 54
   1167b: 9
   1184: 226

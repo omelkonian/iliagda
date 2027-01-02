@@ -194,7 +194,7 @@
 7.194: ✓ [1]
 7.195: ✓ [1]
 7.196: ✓ [1]
-7.197: ✓ [1]
+7.197: ✓ [2]
 7.198: ✓ [2]
 7.199: ✓ [1]
 7.200: ✓ [1]
@@ -298,7 +298,7 @@
 7.298: ✓ [1]
 7.299: ✓ [1]
 7.300: ✓ [1]
-7.301: ✓ [1]
+7.301: ✓ [2]
 7.302: ✓ [1]
 7.303: ✓ [1]
 7.304: ✓ [1]
@@ -348,29 +348,29 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/7.json: 347 verses, 1 unscanned, 0 violations, 122.7 sec
+wrote artifacts/odyssey/explanations/7.json: 347 verses, 1 unscanned, 0 violations, 180.7 sec
 0-meter derivations: 1
 1-meter derivations: 341
 2-meter derivations: 5
 
-1-parse derivations: 287
-2-parse derivations: 60
+1-parse derivations: 285
+2-parse derivations: 62
 3-parse derivations: 0
 4-parse derivations: 4
 
   unwritten: NEVER FIRED
-  longByNature: 1756
-  shortByNature: 2060
-  byLexicon: 26
+  longByNature: 1755
+  shortByNature: 2059
+  byLexicon: 74
   1160: 69
   1161: 12
-  1162: 38
+  1162: 56
   1163: 161
-  merge: 5
-  522: 895
+  merge: 6
+  522: 892
   1173: 131
-  524: 30
+  524: 31
   1168: 10
-  1167a: 22
+  1167a: 24
   1167b: 7
   1184: 179

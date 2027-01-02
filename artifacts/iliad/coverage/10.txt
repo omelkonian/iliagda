@@ -93,7 +93,7 @@
 10.93: ✓ [1]
 10.94: ✓ [1]
 10.95: ✓ [1]
-10.96: ✓ [1]
+10.96: ✓ [2]
 10.97: ✓ [1]
 10.98: ✓ [2,1]
 10.99: ✓ [1]
@@ -130,7 +130,7 @@
 10.130: ✓ [1]
 10.131: ✓ [1]
 10.132: ✓ [1]
-10.133: ✓ [1]
+10.133: ✓ [2]
 10.134: ✓ [1]
 10.135: ✓ [1]
 10.136: ✓ [1]
@@ -374,7 +374,7 @@
 10.374: ✓ [4]
 10.375: ✓ [1]
 10.376: ✓ [1]
-10.377: ✓ [2]
+10.377: ✓ [2,2]
 10.378: ✓ [1]
 10.379: ✓ [2]
 10.380: ✓ [1]
@@ -504,7 +504,7 @@
 10.504: ✓ [2]
 10.505: ✓ [8]
 10.506: ✓ [2]
-10.507: ✓ [1]
+10.507: ✓ [2]
 10.508: ✓ [1]
 10.509: ✓ [1]
 10.510: ✓ [1]
@@ -535,7 +535,7 @@
 10.535: ✓ [1]
 10.536: ✓ [4]
 10.537: ✓ [1]
-10.538: ✓ [1]
+10.538: ✓ [2]
 10.539: ✓ [2,2]
 10.540: ✓ [1]
 10.541: ✓ [1]
@@ -580,14 +580,14 @@
 
 ** STATS **
 
-wrote artifacts/explanations/10.json: 579 verses, 1 unscanned, 0 violations, 289.1 sec
+wrote artifacts/iliad/explanations/10.json: 579 verses, 1 unscanned, 0 violations, 300.2 sec
 0-meter derivations: 1
-1-meter derivations: 554
-2-meter derivations: 23
+1-meter derivations: 553
+2-meter derivations: 24
 3-meter derivations: 1
 
-1-parse derivations: 475
-2-parse derivations: 116
+1-parse derivations: 471
+2-parse derivations: 121
 3-parse derivations: 0
 4-parse derivations: 11
 5-parse derivations: 0
@@ -596,18 +596,18 @@ wrote artifacts/explanations/10.json: 579 verses, 1 unscanned, 0 violations, 289
 8-parse derivations: 1
 
   unwritten: 1
-  longByNature: 2985
-  shortByNature: 3425
-  byLexicon: 51
+  longByNature: 2989
+  shortByNature: 3429
+  byLexicon: 106
   1160: 120
-  1161: 28
-  1162: 76
+  1161: 29
+  1162: 89
   1163: 259
   merge: 8
-  522: 1518
+  522: 1515
   1173: 213
-  524: 78
+  524: 79
   1168: 12
-  1167a: 72
-  1167b: 13
+  1167a: 77
+  1167b: 14
   1184: 259

@@ -409,7 +409,7 @@
 21.409: ✓ [1]
 21.410: ✓ [2]
 21.411: ✓ [1]
-21.412: ✓ [1]
+21.412: ✓ [2]
 21.413: ✓ [1]
 21.414: ✓ [1]
 21.415: ✓ [1]
@@ -435,29 +435,29 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/21.json: 434 verses, 2 unscanned, 0 violations, 215.6 sec
+wrote artifacts/odyssey/explanations/21.json: 434 verses, 2 unscanned, 0 violations, 212.9 sec
 0-meter derivations: 2
 1-meter derivations: 423
 2-meter derivations: 9
 
-1-parse derivations: 350
-2-parse derivations: 88
+1-parse derivations: 349
+2-parse derivations: 89
 3-parse derivations: 1
 4-parse derivations: 2
 
   unwritten: NEVER FIRED
   longByNature: 2201
-  shortByNature: 2609
-  byLexicon: 29
+  shortByNature: 2608
+  byLexicon: 70
   1160: 99
   1161: 14
-  1162: 79
+  1162: 92
   1163: 175
-  merge: 9
-  522: 1133
+  merge: 10
+  522: 1129
   1173: 139
-  524: 63
+  524: 65
   1168: 3
-  1167a: 33
+  1167a: 34
   1167b: 10
   1184: 222

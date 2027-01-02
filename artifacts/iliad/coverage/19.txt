@@ -36,7 +36,7 @@
 19.36: ✓ [1]
 19.37: ✓ [1]
 19.38: ✓ [1]
-19.39: ✓ [2,1]
+19.39: ✓ [1,1]
 19.40: ✓ [1]
 19.41: ✓ [2]
 19.42: ✓ [1]
@@ -122,7 +122,7 @@
 19.122: ✓ [1]
 19.123: ✓ [1]
 19.124: ✓ [2]
-19.125: ✓ [1]
+19.125: ✓ [2]
 19.126: ✓ [1]
 19.127: ✓ [1]
 19.128: ✓ [1]
@@ -226,7 +226,7 @@
 19.226: ✓ [1]
 19.227: ✓ [1]
 19.228: ✓ [2]
-19.229: ✓ [1]
+19.229: ✓ [1,1]
 19.230: ✓ [1]
 19.231: ✓ [2]
 19.232: ✓ [1]
@@ -283,7 +283,7 @@
 19.283: ✓ [1]
 19.284: ✓ [1]
 19.285: ✓ [1]
-19.286: ✓ [2]
+19.286: ✓ [4]
 19.287: ✓ [1]
 19.288: ✓ [1]
 19.289: ✓ [1,1]
@@ -364,7 +364,7 @@
 19.364: ✓ [1]
 19.365: ✓ [1]
 19.366: ✓ [1]
-19.367: ✓ [1]
+19.367: ✓ [2]
 19.368: ✓ [1]
 19.369: ✓ [1]
 19.370: ✓ [2]
@@ -425,29 +425,29 @@
 
 ** STATS **
 
-wrote artifacts/explanations/19.json: 424 verses, 0 unscanned, 0 violations, 69.7 sec
+wrote artifacts/iliad/explanations/19.json: 424 verses, 0 unscanned, 0 violations, 208.9 sec
 0-meter derivations: 0
-1-meter derivations: 411
-2-meter derivations: 13
+1-meter derivations: 410
+2-meter derivations: 14
 
 1-parse derivations: 352
 2-parse derivations: 81
 3-parse derivations: 0
-4-parse derivations: 4
+4-parse derivations: 5
 
   unwritten: NEVER FIRED
-  longByNature: 2096
-  shortByNature: 2467
-  byLexicon: 32
+  longByNature: 2097
+  shortByNature: 2471
+  byLexicon: 96
   1160: 115
   1161: 14
-  1162: 65
-  1163: 184
-  merge: 3
-  522: 1142
+  1162: 86
+  1163: 187
+  merge: 4
+  522: 1139
   1173: 152
-  524: 56
+  524: 58
   1168: 6
-  1167a: 33
+  1167a: 38
   1167b: 9
-  1184: 203
+  1184: 204

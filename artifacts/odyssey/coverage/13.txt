@@ -1,5 +1,5 @@
 13.1: ✓ [1]
-13.2: ✓ [2]
+13.2: ✓ [1]
 13.3: ✓ [1]
 13.4: ✓ [4]
 13.5: ✓ [1]
@@ -130,7 +130,7 @@
 13.130: ✓ [1]
 13.131: ✓ [1]
 13.132: ✓ [1]
-13.133: ✓ [1]
+13.133: ✓ [2]
 13.134: ✓ [2]
 13.135: ✓ [2]
 13.136: ✓ [4]
@@ -181,7 +181,7 @@
 13.181: ✓ [1]
 13.182: ✓ [1]
 13.183: ✓ [1]
-13.184: ×
+13.184: ✓ [1]
 13.185: ✓ [1]
 13.186: ✓ [1]
 13.187: ✓ [1]
@@ -441,12 +441,12 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/13.json: 440 verses, 1 unscanned, 0 violations, 235.4 sec
-0-meter derivations: 1
-1-meter derivations: 431
+wrote artifacts/odyssey/explanations/13.json: 440 verses, 0 unscanned, 0 violations, 228.4 sec
+0-meter derivations: 0
+1-meter derivations: 432
 2-meter derivations: 8
 
-1-parse derivations: 351
+1-parse derivations: 352
 2-parse derivations: 84
 3-parse derivations: 0
 4-parse derivations: 11
@@ -455,19 +455,19 @@ wrote artifacts/odyssey/explanations/13.json: 440 verses, 1 unscanned, 0 violati
 7-parse derivations: 0
 8-parse derivations: 1
 
-  unwritten: NEVER FIRED
-  longByNature: 2275
-  shortByNature: 2465
-  byLexicon: 34
+  unwritten: 1
+  longByNature: 2281
+  shortByNature: 2470
+  byLexicon: 90
   1160: 126
   1161: 13
-  1162: 79
-  1163: 214
+  1162: 96
+  1163: 215
   merge: 7
-  522: 1110
+  522: 1111
   1173: 147
-  524: 37
+  524: 38
   1168: 6
-  1167a: 32
-  1167b: 8
+  1167a: 33
+  1167b: 9
   1184: 213

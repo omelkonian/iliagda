@@ -185,7 +185,7 @@
 24.185: ✓ [1]
 24.186: ✓ [1]
 24.187: ✓ [2]
-24.188: ✓ [2,2]
+24.188: ✓ [2]
 24.189: ✓ [2]
 24.190: ✓ [1]
 24.191: ✓ [1]
@@ -232,7 +232,7 @@
 24.232: ✓ [1]
 24.233: ✓ [2]
 24.234: ✓ [4]
-24.235: ✓ [1]
+24.235: ✓ [2]
 24.236: ✓ [1]
 24.237: ✓ [1]
 24.238: ✓ [1]
@@ -350,7 +350,7 @@
 24.350: ✓ [1]
 24.351: ✓ [1]
 24.352: ✓ [2]
-24.353: ✓ [1]
+24.353: ✓ [2]
 24.354: ✓ [1]
 24.355: ✓ [1]
 24.356: ✓ [1]
@@ -364,7 +364,7 @@
 24.364: ✓ [1]
 24.365: ✓ [2]
 24.366: ✓ [1]
-24.367: ✓ [1]
+24.367: ✓ [2]
 24.368: ✓ [1]
 24.369: ✓ [1]
 24.370: ✓ [1]
@@ -382,7 +382,7 @@
 24.382: ✓ [2]
 24.383: ✓ [1]
 24.384: ✓ [1]
-24.385: ✓ [1]
+24.385: ✓ [2]
 24.386: ✓ [2]
 24.387: ✓ [1]
 24.388: ✓ [1]
@@ -446,7 +446,7 @@
 24.446: ✓ [1]
 24.447: ✓ [1]
 24.448: ✓ [1]
-24.449: ✓ [2]
+24.449: ✓ [1]
 24.450: ✓ [2]
 24.451: ✓ [1]
 24.452: ✓ [1]
@@ -549,14 +549,14 @@
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/24.json: 548 verses, 1 unscanned, 0 violations, 335.9 sec
+wrote artifacts/odyssey/explanations/24.json: 548 verses, 1 unscanned, 0 violations, 307.2 sec
 0-meter derivations: 1
-1-meter derivations: 534
-2-meter derivations: 12
+1-meter derivations: 535
+2-meter derivations: 11
 3-meter derivations: 1
 
-1-parse derivations: 431
-2-parse derivations: 116
+1-parse derivations: 428
+2-parse derivations: 118
 3-parse derivations: 0
 4-parse derivations: 12
 5-parse derivations: 0
@@ -565,18 +565,18 @@ wrote artifacts/odyssey/explanations/24.json: 548 verses, 1 unscanned, 0 violati
 8-parse derivations: 2
 
   unwritten: NEVER FIRED
-  longByNature: 2742
-  shortByNature: 3265
-  byLexicon: 43
+  longByNature: 2736
+  shortByNature: 3262
+  byLexicon: 121
   1160: 112
   1161: 18
-  1162: 89
-  1163: 257
-  merge: 14
-  522: 1444
+  1162: 112
+  1163: 256
+  merge: 16
+  522: 1431
   1173: 180
-  524: 52
+  524: 58
   1168: 7
-  1167a: 48
+  1167a: 52
   1167b: 5
   1184: 296

@@ -48,7 +48,7 @@
 22.48: ✓ [1]
 22.49: ✓ [1]
 22.50: ✓ [1]
-22.51: ✓ [1]
+22.51: ✓ [2]
 22.52: ✓ [2]
 22.53: ✓ [1]
 22.54: ✓ [1]
@@ -296,7 +296,7 @@
 22.296: ✓ [2]
 22.297: ✓ [1]
 22.298: ✓ [2]
-22.299: ✓ [2]
+22.299: ✓ [1]
 22.300: ✓ [1]
 22.301: ✓ [2]
 22.302: ✓ [1]
@@ -393,7 +393,7 @@
 22.393: ✓ [2]
 22.394: ✓ [1]
 22.395: ✓ [2,2]
-22.396: ✓ [2]
+22.396: ✓ [1]
 22.397: ✓ [1]
 22.398: ✓ [1]
 22.399: ✓ [1]
@@ -498,11 +498,11 @@
 22.498: ✓ [1]
 22.499: ✓ [1]
 22.500: ✓ [2]
-22.501: ✓ [1]
+22.501: ✓ [2]
 
 ** STATS **
 
-wrote artifacts/odyssey/explanations/22.json: 501 verses, 0 unscanned, 0 violations, 277.5 sec
+wrote artifacts/odyssey/explanations/22.json: 501 verses, 0 unscanned, 0 violations, 250.2 sec
 0-meter derivations: 0
 1-meter derivations: 494
 2-meter derivations: 6
@@ -518,18 +518,18 @@ wrote artifacts/odyssey/explanations/22.json: 501 verses, 0 unscanned, 0 violati
 8-parse derivations: 1
 
   unwritten: NEVER FIRED
-  longByNature: 2446
-  shortByNature: 2981
-  byLexicon: 38
+  longByNature: 2445
+  shortByNature: 2982
+  byLexicon: 107
   1160: 121
-  1161: 23
-  1162: 88
+  1161: 22
+  1162: 115
   1163: 221
   merge: 11
-  522: 1297
+  522: 1295
   1173: 153
-  524: 65
+  524: 66
   1168: 16
-  1167a: 32
+  1167a: 36
   1167b: 3
   1184: 262

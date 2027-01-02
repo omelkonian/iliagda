@@ -206,7 +206,7 @@
 22.206: ✓ [2]
 22.207: ✓ [1]
 22.208: ✓ [1]
-22.209: ✓ [1,1]
+22.209: ✓ [1]
 22.210: ✓ [1]
 22.211: ✓ [1]
 22.212: ✓ [1]
@@ -467,7 +467,7 @@
 22.467: ✓ [2]
 22.468: ✓ [2,1]
 22.469: ✓ [2]
-22.470: ✓ [4,2]
+22.470: ✓ [4]
 22.471: ✓ [2]
 22.472: ✓ [1]
 22.473: ✓ [1]
@@ -516,14 +516,14 @@
 
 ** STATS **
 
-wrote artifacts/explanations/22.json: 515 verses, 2 unscanned, 0 violations, 238.7 sec
+wrote artifacts/iliad/explanations/22.json: 515 verses, 2 unscanned, 0 violations, 206.9 sec
 0-meter derivations: 2
-1-meter derivations: 503
-2-meter derivations: 9
+1-meter derivations: 505
+2-meter derivations: 7
 3-meter derivations: 1
 
-1-parse derivations: 389
-2-parse derivations: 121
+1-parse derivations: 388
+2-parse derivations: 120
 3-parse derivations: 0
 4-parse derivations: 13
 5-parse derivations: 0
@@ -532,18 +532,18 @@ wrote artifacts/explanations/22.json: 515 verses, 2 unscanned, 0 violations, 238
 8-parse derivations: 1
 
   unwritten: 2
-  longByNature: 2470
-  shortByNature: 3101
-  byLexicon: 56
+  longByNature: 2460
+  shortByNature: 3092
+  byLexicon: 119
   1160: 111
   1161: 26
-  1162: 89
-  1163: 220
+  1162: 104
+  1163: 218
   merge: 4
-  522: 1359
-  1173: 163
-  524: 81
+  522: 1353
+  1173: 162
+  524: 84
   1168: 15
-  1167a: 57
-  1167b: 8
-  1184: 241
+  1167a: 55
+  1167b: 7
+  1184: 240
